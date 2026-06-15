@@ -1,0 +1,3102 @@
+{
+  "slider": [
+    {
+      "id": 20,
+      "section_id": null,
+      "additional": {
+        "shared_locale": {
+          "gallery": "ka"
+        }
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-07-05T15:16:20.000000Z",
+      "updated_at": "2024-03-28T07:21:30.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "For Bachelors",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "redirect_link": "https://alte.edu.ge/en/for-bachelors"
+      },
+      "active": 1,
+      "translation": {
+        "id": 40,
+        "post_id": 20,
+        "locale": "en",
+        "title": "For Bachelors",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "redirect_link": "https://alte.edu.ge/en/for-bachelors"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [
+        {
+          "id": 5989,
+          "post_id": 20,
+          "locale": "ka",
+          "file": "gallery/UKM2IrtOX1.webp",
+          "name": "K586orEIjR.webp",
+          "video_link": null,
+          "alt": "\u10d1\u10d0\u10d9\u10d0\u10da\u10d0\u10d5\u10e0\u10d8\u10d0\u10e2\u10d8",
+          "type": "gallery",
+          "sort": 0,
+          "main": 1,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 5990,
+          "post_id": 20,
+          "locale": "en",
+          "file": "gallery/SEJ11wyXGb.webp",
+          "name": "K586orEIjR.webp",
+          "video_link": null,
+          "alt": "For Bachelors",
+          "type": "gallery",
+          "sort": 0,
+          "main": 1,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 2,
+        "component_id": 6,
+        "post_id": 20,
+        "directory_id": null,
+        "created_at": "2023-07-05T15:16:21.000000Z",
+        "updated_at": "2023-07-06T11:25:29.000000Z",
+        "data_type": "manual",
+        "sort": 0,
+        "directory": null
+      },
+      "section": null
+    },
+    {
+      "id": 460,
+      "section_id": null,
+      "additional": {
+        "shared_locale": {
+          "gallery": "ka"
+        }
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2024-02-07T08:01:55.000000Z",
+      "updated_at": "2024-03-22T14:06:30.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Lifelong learning center",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "redirect_link": "https://alte.edu.ge/en/lifelong-learning"
+      },
+      "active": 1,
+      "translation": {
+        "id": 920,
+        "post_id": 460,
+        "locale": "en",
+        "title": "Lifelong learning center",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "redirect_link": "https://alte.edu.ge/en/lifelong-learning"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [
+        {
+          "id": 5991,
+          "post_id": 460,
+          "locale": "ka",
+          "file": "gallery/0EknY9XuMn.webp",
+          "name": "BcHaK6Ate7.webp",
+          "video_link": null,
+          "alt": "\u10e3\u10ec\u10e7\u10d5\u10d4\u10e2\u10d8 \u10d2\u10d0\u10dc\u10d0\u10d7\u10da\u10d4\u10d1\u10d8\u10e1 \u10ea\u10d4\u10dc\u10e2\u10e0\u10d8",
+          "type": "gallery",
+          "sort": 0,
+          "main": 1,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 5992,
+          "post_id": 460,
+          "locale": "en",
+          "file": "gallery/lye1cuQpsX.webp",
+          "name": "BcHaK6Ate7.webp",
+          "video_link": null,
+          "alt": "Lifelong learning center",
+          "type": "gallery",
+          "sort": 0,
+          "main": 1,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 249,
+        "component_id": 6,
+        "post_id": 460,
+        "directory_id": null,
+        "created_at": "2024-02-07T08:01:55.000000Z",
+        "updated_at": "2024-03-28T07:25:55.000000Z",
+        "data_type": "manual",
+        "sort": 1,
+        "directory": null
+      },
+      "section": null
+    },
+    {
+      "id": 30,
+      "section_id": null,
+      "additional": {
+        "shared_locale": {
+          "gallery": "ka"
+        }
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-07-06T10:51:34.000000Z",
+      "updated_at": "2024-03-28T07:22:48.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "For Masters",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "redirect_link": "https://alte.edu.ge/en/for-masters"
+      },
+      "active": 1,
+      "translation": {
+        "id": 60,
+        "post_id": 30,
+        "locale": "en",
+        "title": "For Masters",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "redirect_link": "https://alte.edu.ge/en/for-masters"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [
+        {
+          "id": 5993,
+          "post_id": 30,
+          "locale": "ka",
+          "file": "gallery/OfvMilUqQi.webp",
+          "name": "KUBj6knLiN.webp",
+          "video_link": null,
+          "alt": "\u10db\u10d0\u10d2\u10d8\u10e1\u10e2\u10e0\u10d0\u10e2\u10e3\u10e0\u10d0",
+          "type": "gallery",
+          "sort": 0,
+          "main": 1,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 5994,
+          "post_id": 30,
+          "locale": "en",
+          "file": "gallery/nUTuSghJLj.webp",
+          "name": "KUBj6knLiN.webp",
+          "video_link": null,
+          "alt": "For Masters",
+          "type": "gallery",
+          "sort": 0,
+          "main": 1,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 10,
+        "component_id": 6,
+        "post_id": 30,
+        "directory_id": null,
+        "created_at": "2023-07-06T10:51:34.000000Z",
+        "updated_at": "2024-03-28T07:25:55.000000Z",
+        "data_type": "manual",
+        "sort": 2,
+        "directory": null
+      },
+      "section": null
+    },
+    {
+      "id": 31,
+      "section_id": null,
+      "additional": {
+        "shared_locale": {
+          "gallery": "ka"
+        }
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-07-06T10:54:16.000000Z",
+      "updated_at": "2024-03-28T07:24:04.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "International Students",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "redirect_link": "https://alte.edu.ge/en/for-international-students"
+      },
+      "active": 1,
+      "translation": {
+        "id": 62,
+        "post_id": 31,
+        "locale": "en",
+        "title": "International Students",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "redirect_link": "https://alte.edu.ge/en/for-international-students"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [
+        {
+          "id": 5995,
+          "post_id": 31,
+          "locale": "ka",
+          "file": "gallery/1kLllsdjqq.webp",
+          "name": "QUKNJBQLzE.webp",
+          "video_link": null,
+          "alt": "\u10e1\u10d0\u10d4\u10e0\u10d7\u10d0\u10e8\u10dd\u10e0\u10d8\u10e1\u10dd \u10e1\u10e2\u10e3\u10d3\u10d4\u10dc\u10e2\u10d4\u10d1\u10d8",
+          "type": "gallery",
+          "sort": 0,
+          "main": 1,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 5996,
+          "post_id": 31,
+          "locale": "en",
+          "file": "gallery/1Hv62KOzWz.webp",
+          "name": "QUKNJBQLzE.webp",
+          "video_link": null,
+          "alt": "International Students",
+          "type": "gallery",
+          "sort": 0,
+          "main": 1,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 11,
+        "component_id": 6,
+        "post_id": 31,
+        "directory_id": null,
+        "created_at": "2023-07-06T10:54:16.000000Z",
+        "updated_at": "2024-03-28T07:25:55.000000Z",
+        "data_type": "manual",
+        "sort": 3,
+        "directory": null
+      },
+      "section": null
+    }
+  ],
+  "stats": [
+    {
+      "id": 110,
+      "section_id": null,
+      "additional": {
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 11,
+      "sort": null,
+      "created_at": "2023-12-21T09:14:48.000000Z",
+      "updated_at": "2025-10-27T14:03:20.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Graduates",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "value": "3210"
+      },
+      "active": 1,
+      "translation": {
+        "id": 220,
+        "post_id": 110,
+        "locale": "en",
+        "title": "Graduates",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "value": "3210"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 79,
+        "component_id": 13,
+        "post_id": 110,
+        "directory_id": null,
+        "created_at": "2023-12-21T09:14:48.000000Z",
+        "updated_at": "2023-12-21T09:14:48.000000Z",
+        "data_type": "manual",
+        "sort": null,
+        "directory": null
+      },
+      "section": null
+    },
+    {
+      "id": 33,
+      "section_id": null,
+      "additional": {
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 11,
+      "sort": null,
+      "created_at": "2023-07-06T11:00:03.000000Z",
+      "updated_at": "2025-10-27T14:02:49.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Students",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "value": "2917"
+      },
+      "active": 1,
+      "translation": {
+        "id": 66,
+        "post_id": 33,
+        "locale": "en",
+        "title": "Students",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "value": "2917"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 13,
+        "component_id": 13,
+        "post_id": 33,
+        "directory_id": null,
+        "created_at": "2023-07-06T11:00:03.000000Z",
+        "updated_at": "2023-07-06T16:04:37.000000Z",
+        "data_type": "manual",
+        "sort": 0,
+        "directory": null
+      },
+      "section": null
+    },
+    {
+      "id": 34,
+      "section_id": null,
+      "additional": {
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 11,
+      "sort": null,
+      "created_at": "2023-07-06T11:00:27.000000Z",
+      "updated_at": "2025-10-28T12:06:55.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Countries",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "value": "50"
+      },
+      "active": 1,
+      "translation": {
+        "id": 68,
+        "post_id": 34,
+        "locale": "en",
+        "title": "Countries",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "value": "50"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 14,
+        "component_id": 13,
+        "post_id": 34,
+        "directory_id": null,
+        "created_at": "2023-07-06T11:00:27.000000Z",
+        "updated_at": "2023-07-06T16:04:37.000000Z",
+        "data_type": "manual",
+        "sort": 1,
+        "directory": null
+      },
+      "section": null
+    },
+    {
+      "id": 35,
+      "section_id": null,
+      "additional": {
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 11,
+      "sort": null,
+      "created_at": "2023-07-06T11:01:03.000000Z",
+      "updated_at": "2025-10-28T12:07:04.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Partners",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "value": "200"
+      },
+      "active": 1,
+      "translation": {
+        "id": 70,
+        "post_id": 35,
+        "locale": "en",
+        "title": "Partners",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "value": "200"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 15,
+        "component_id": 13,
+        "post_id": 35,
+        "directory_id": null,
+        "created_at": "2023-07-06T11:01:03.000000Z",
+        "updated_at": "2023-07-06T16:02:57.000000Z",
+        "data_type": "manual",
+        "sort": 3,
+        "directory": null
+      },
+      "section": null
+    }
+  ],
+  "schools": [
+    {
+      "id": 109,
+      "section_id": 97,
+      "additional": {
+        "color": "#2f95bd",
+        "shared_locale": {
+          "gallery": "ka"
+        }
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-12-18T10:40:01.000000Z",
+      "updated_at": "2026-01-22T11:17:53.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "International Medical",
+      "description": "International Medical School offers Medical Doctor and Dentistry programs to Georgian and International students.",
+      "text": "<p>Medicine is a combined system of scientific knowledge, technology, and practical application, with the aim of diagnosis, treatment, and rehabilitation of disease, as well as working to enhance, and maintain productivity and quality of life. The importance of medicine requires skilled professionals, who are always ready to assume the responsibility of maintaining the well-being of others.</p><p>The mission of the International Medical School is to empower and help every single person, who wants to become a competent doctor and health professional, to educate and empower future clinicians to practice patient-centered medicine of the highest standard, prepare competent and compassionate world-class healthcare physicians while fostering a diverse community of aspiring healthcare professionals from around the globe.<br><br><strong>International Medical School offers Medical Doctor and Dentistry programs to Georgian and International students.</strong><br><br><br>The international medical program follows the standards set by the World Federation for Medical Education. The International School of Medicine is a member of both the European Association for Quality Assurance in Higher Education (ENQA) and the Association for Medical Education in Europe (AMEE). The diploma of Alte University is recognized in all European countries, in the USA by ECFMG, in Turkey, India, and in many other countries.<br><br><br><strong>The course is taught in English.</strong><br><br><br>After the course completion, degree holders can continue their study for a Doctorate, or apply for a Residency course, or a residency course equivalent in accordance with laws of their counties, and after completing a standardized unified state examination can begin to pursue their own medical practice.<br><br><br><strong>For more information on international student admission rules, </strong><a href=\"https://alte.edu.ge/en/pages/international-students\"><strong>click here.</strong></a></p>",
+      "locale_additional": {
+        "html_title": "",
+        "banner_title": "International Medical School"
+      },
+      "active": 1,
+      "translation": {
+        "id": 218,
+        "post_id": 109,
+        "locale": "en",
+        "title": "International Medical",
+        "description": "International Medical School offers Medical Doctor and Dentistry programs to Georgian and International students.",
+        "text": "<p>Medicine is a combined system of scientific knowledge, technology, and practical application, with the aim of diagnosis, treatment, and rehabilitation of disease, as well as working to enhance, and maintain productivity and quality of life. The importance of medicine requires skilled professionals, who are always ready to assume the responsibility of maintaining the well-being of others.</p><p>The mission of the International Medical School is to empower and help every single person, who wants to become a competent doctor and health professional, to educate and empower future clinicians to practice patient-centered medicine of the highest standard, prepare competent and compassionate world-class healthcare physicians while fostering a diverse community of aspiring healthcare professionals from around the globe.<br><br><strong>International Medical School offers Medical Doctor and Dentistry programs to Georgian and International students.</strong><br><br><br>The international medical program follows the standards set by the World Federation for Medical Education. The International School of Medicine is a member of both the European Association for Quality Assurance in Higher Education (ENQA) and the Association for Medical Education in Europe (AMEE). The diploma of Alte University is recognized in all European countries, in the USA by ECFMG, in Turkey, India, and in many other countries.<br><br><br><strong>The course is taught in English.</strong><br><br><br>After the course completion, degree holders can continue their study for a Doctorate, or apply for a Residency course, or a residency course equivalent in accordance with laws of their counties, and after completing a standardized unified state examination can begin to pursue their own medical practice.<br><br><br><strong>For more information on international student admission rules, </strong><a href=\"https://alte.edu.ge/en/pages/international-students\"><strong>click here.</strong></a></p>",
+        "locale_additional": {
+          "html_title": "",
+          "banner_title": "International Medical School"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [
+        {
+          "id": 1,
+          "parent_id": null,
+          "type_id": 2,
+          "order_by": null,
+          "deleted_at": null,
+          "created_at": "2023-07-06T09:00:31.000000Z",
+          "updated_at": "2023-07-06T09:00:31.000000Z",
+          "hidden": 0,
+          "locale": "en",
+          "title": "Medicine",
+          "desc": null,
+          "pivot": {
+            "post_id": 109,
+            "directory_id": 1
+          },
+          "translations": [
+            {
+              "id": 1,
+              "title": "\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d0",
+              "desc": null,
+              "directory_id": 1,
+              "locale": "ka"
+            },
+            {
+              "id": 2,
+              "title": "Medicine",
+              "desc": null,
+              "directory_id": 1,
+              "locale": "en"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": 5997,
+          "post_id": 109,
+          "locale": "ka",
+          "file": "gallery/fwbnZ0WKpb.webp",
+          "name": "\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d0.webp",
+          "video_link": "",
+          "alt": "",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [
+        {
+          "id": 355,
+          "locale": "ka",
+          "slug": "ka/meditsinis-saertashoriso-2",
+          "slugable_id": 109,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2023-12-18T10:40:01.000000Z",
+          "updated_at": "2023-12-18T10:40:01.000000Z",
+          "base": "meditsinis-saertashoriso-2"
+        },
+        {
+          "id": 356,
+          "locale": "en",
+          "slug": "en/international-medical-2",
+          "slugable_id": 109,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2023-12-18T10:40:01.000000Z",
+          "updated_at": "2024-01-05T13:17:45.000000Z",
+          "base": "international-medical-2"
+        }
+      ],
+      "post_directories": [
+        {
+          "id": 250,
+          "post_id": 109,
+          "directory_id": 1,
+          "type": "topics"
+        }
+      ],
+      "component_post_directory": {
+        "id": 78,
+        "component_id": 21,
+        "post_id": 109,
+        "directory_id": null,
+        "created_at": "2023-12-21T08:55:13.000000Z",
+        "updated_at": "2025-01-14T14:14:10.000000Z",
+        "data_type": "connected",
+        "sort": 0,
+        "directory": null
+      },
+      "section": {
+        "id": 97,
+        "type_id": 6,
+        "parent_id": 21,
+        "additional": {
+          "color": "#2f95bd",
+          "shared_locale": null
+        },
+        "list": 0,
+        "detail": 1,
+        "published": 1,
+        "user_id": 8,
+        "sort": 3,
+        "created_at": "2023-12-14T09:59:16.000000Z",
+        "updated_at": "2026-06-11T10:11:02.000000Z",
+        "deleted_at": null,
+        "type_name": "school",
+        "title": "International Medical",
+        "description": "<p>Study Medicine or Dentistry at Alte University! Earn a globally recognized degree with top medical standards and prepare for a successful healthcare career.</p>",
+        "text": "<p>Medicine is a combined system of scientific knowledge, technology, and practical application, with the aim of diagnosis, treatment, and rehabilitation of disease, as well as working to enhance, and maintain productivity and quality of life. The importance of medicine requires skilled professionals, who are always ready to assume the responsibility of maintaining the well-being of others.</p><p>&nbsp;</p><p>The mission of the International Medical School is to empower and help every single person, who wants to become a competent doctor and health professional, to educate and empower future clinicians to practice patient-centered medicine of the highest standard, prepare competent and compassionate world-class healthcare physicians while fostering a diverse community of aspiring healthcare professionals from around the globe.</p><p>&nbsp;</p><p>International Medical School offers Medical Doctor and Dentistry programs to Georgian and International students.</p><p>&nbsp;</p><p>The international medical program follows the standards set by the World Federation for Medical Education. The International School of Medicine is a member of both the European Association for Quality Assurance in Higher Education (ENQA) and the Association for Medical Education in Europe (AMEE). The diploma of Alte University is recognized in all European countries, in the USA by ECFMG, in Turkey, India, and in many other countries.</p><p>&nbsp;</p><p><strong>The course is taught in English.</strong><br>&nbsp;</p><p>After the course completion, degree holders can continue their study for a Doctorate, or apply for a Residency course, or a residency course equivalent in accordance with laws of their counties, and after completing a standardized unified state examination can begin to pursue their own medical practice.</p><p>&nbsp;</p><p><strong>For more information on international student admission rules, </strong><a href=\"https://new.alte.ge/en/for-international-students\"><strong>click here.</strong></a></p>",
+        "locale_additional": {
+          "html_title": "\ud83c\udfe5 International School of Medicine | Alte University"
+        },
+        "active": 1,
+        "slugs": [
+          {
+            "id": 333,
+            "locale": "ka",
+            "slug": "ka/meditsinis-saertashoriso",
+            "slugable_id": 97,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-12-14T09:59:16.000000Z",
+            "updated_at": "2023-12-18T10:36:12.000000Z",
+            "base": "/meditsinis-saertashoriso"
+          },
+          {
+            "id": 334,
+            "locale": "en",
+            "slug": "en/international-medical",
+            "slugable_id": 97,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-12-14T09:59:16.000000Z",
+            "updated_at": "2024-01-05T13:16:44.000000Z",
+            "base": "/international-medical"
+          }
+        ],
+        "translations": [
+          {
+            "id": 193,
+            "section_id": 97,
+            "locale": "ka",
+            "title": "\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d8\u10e1 \u10e1\u10d0\u10d4\u10e0\u10d7\u10d0\u10e8\u10dd\u10e0\u10d8\u10e1\u10dd",
+            "description": "<p>\u10d8\u10e1\u10ec\u10d0\u10d5\u10da\u10d4 \u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d0 \u10d0\u10dc \u10e1\u10e2\u10dd\u10db\u10d0\u10e2\u10dd\u10da\u10dd\u10d2\u10d8\u10d0 \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10e8\u10d8 \u10d3\u10d0 \u10db\u10dd\u10d8\u10de\u10dd\u10d5\u10d4 \u10e1\u10d0\u10d4\u10e0\u10d7\u10d0\u10e8\u10dd\u10e0\u10d8\u10e1\u10dd \u10d0\u10e6\u10d8\u10d0\u10e0\u10d4\u10d1\u10e3\u10da\u10d8 \u10d3\u10d8\u10de\u10da\u10dd\u10db\u10d8!</p><p>&nbsp;</p><p>&nbsp;</p>",
+            "text": "<p>\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d0 \u10db\u10d4\u10ea\u10dc\u10d8\u10d4\u10e0\u10e3\u10da\u10d8 \u10ea\u10dd\u10d3\u10dc\u10d8\u10e1, \u10e2\u10d4\u10e5\u10dc\u10dd\u10da\u10dd\u10d2\u10d8\u10d4\u10d1\u10d8\u10e1\u10d0 \u10d3\u10d0 \u10de\u10e0\u10d0\u10e5\u10e2\u10d8\u10d9\u10e3\u10da \u10e6\u10dd\u10dc\u10d8\u10e1\u10eb\u10d8\u10d4\u10d1\u10d0\u10d7\u10d0 \u10e1\u10d8\u10e1\u10e2\u10d4\u10db\u10d0\u10d0, \u10e0\u10dd\u10db\u10d4\u10da\u10d8\u10ea \u10db\u10d8\u10d6\u10dc\u10d0\u10d3 \u10d8\u10e1\u10d0\u10ee\u10d0\u10d5\u10e1 \u10d0\u10d3\u10d0\u10db\u10d8\u10d0\u10dc\u10d8\u10e1 \u10d3\u10d0\u10d0\u10d5\u10d0\u10d3\u10d4\u10d1\u10d0\u10d7\u10d0 \u10d3\u10d8\u10d0\u10d2\u10dc\u10dd\u10e1\u10e2\u10d8\u10e0\u10d4\u10d1\u10d0\u10e1, \u10db\u10d9\u10e3\u10e0\u10dc\u10d0\u10da\u10dd\u10d1\u10d0\u10e1\u10d0 \u10d3\u10d0 \u10de\u10e0\u10dd\u10e4\u10d8\u10da\u10d0\u10e5\u10e2\u10d8\u10d9\u10d0\u10e1, \u10db\u10d8\u10e1\u10d8 \u10ef\u10d0\u10dc\u10db\u10e0\u10d7\u10d4\u10da\u10dd\u10d1\u10d8\u10e1\u10d0 \u10d3\u10d0 \u10e8\u10e0\u10dd\u10db\u10d8\u10e1\u10e3\u10dc\u10d0\u10e0\u10d8\u10d0\u10dc\u10dd\u10d1\u10d8\u10e1 \u10e8\u10d4\u10dc\u10d0\u10e0\u10e9\u10e3\u10dc\u10d4\u10d1\u10d0\u10e1, \u10d2\u10d0\u10e3\u10db\u10ef\u10dd\u10d1\u10d4\u10e1\u10d4\u10d1\u10d0\u10e1\u10d0 \u10d3\u10d0 \u10e1\u10d8\u10ea\u10dd\u10ea\u10ee\u10da\u10d8\u10e1 \u10d2\u10d0\u10ee\u10d0\u10dc\u10d2\u10e0\u10eb\u10da\u10d8\u10d5\u10d4\u10d1\u10d0\u10e1. \u10d0\u10db\u10d3\u10d4\u10dc\u10d0\u10d3 \u10d8\u10e1 \u10e3\u10db\u10dc\u10d8\u10e8\u10d5\u10dc\u10d4\u10da\u10dd\u10d5\u10d0\u10dc\u10d4\u10e1\u10d8 \u10d3\u10d0\u10e0\u10d2\u10d8\u10d0, \u10e0\u10dd\u10db\u10d4\u10da\u10d8\u10ea \u10db\u10e3\u10d3\u10db\u10d8\u10d5\u10d0\u10d3 \u10e1\u10d0\u10ed\u10d8\u10e0\u10dd\u10d4\u10d1\u10e1 \u10d2\u10d0\u10db\u10dd\u10ea\u10d3\u10d8\u10da \u10d3\u10d0 \u10de\u10e0\u10dd\u10e4\u10d4\u10e1\u10d8\u10dd\u10dc\u10d0\u10da \u10d9\u10d0\u10d3\u10e0\u10e1, \u10e0\u10dd\u10db\u10d4\u10da\u10d8\u10ea \u10d3\u10e0\u10dd\u10d8\u10e1 \u10dc\u10d4\u10d1\u10d8\u10e1\u10db\u10d8\u10d4\u10e0 \u10db\u10dd\u10dc\u10d0\u10d9\u10d5\u10d4\u10d7\u10e8\u10d8 \u10db\u10d6\u10d0\u10d3 \u10d0\u10e0\u10d8\u10e1 \u10d8\u10e7\u10dd\u10e1 \u10e1\u10ee\u10d5\u10d8\u10e1\u10d8 \u10e1\u10d8\u10ea\u10dd\u10ea\u10ee\u10da\u10d8\u10e1 \u10e1\u10d0\u10d3\u10d0\u10e0\u10d0\u10ef\u10dd\u10d6\u10d4.</p><p>&nbsp;</p><p>\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d8\u10e1 \u10e1\u10d0\u10d4\u10e0\u10d7\u10d0\u10e8\u10dd\u10e0\u10d8\u10e1\u10dd \u10e1\u10d9\u10dd\u10da\u10d0 \u10e5\u10d0\u10e0\u10d7\u10d5\u10d4\u10da \u10d3\u10d0 \u10e1\u10d0\u10d4\u10e0\u10d7\u10d0\u10e8\u10dd\u10e0\u10d8\u10e1\u10dd \u10e1\u10e2\u10e3\u10d3\u10d4\u10dc\u10e2\u10d4\u10d1\u10e1 \u10e1\u10d7\u10d0\u10d5\u10d0\u10d6\u10dd\u10d1\u10e1 \u10dd\u10e0 \u10d8\u10dc\u10d2\u10da\u10d8\u10e1\u10e3\u10e0\u10d4\u10dc\u10dd\u10d5\u10d0\u10dc \u10de\u10e0\u10dd\u10d2\u10e0\u10d0\u10db\u10d0\u10e1: \u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d0&nbsp; \u10d3\u10d0 \u10e1\u10e2\u10dd\u10db\u10d0\u10e2\u10dd\u10da\u10dd\u10d2\u10d8\u10d0.</p><p>&nbsp;</p><p>\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d8\u10e1 \u10e1\u10d0\u10d4\u10e0\u10d7\u10d0\u10e8\u10dd\u10e0\u10d8\u10e1\u10dd \u10de\u10e0\u10dd\u10d2\u10e0\u10d0\u10db\u10d0 \u10e8\u10d4\u10e5\u10db\u10dc\u10d8\u10da\u10d8\u10d0 \u10e1\u10d0\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10dd \u10d2\u10d0\u10dc\u10d0\u10d7\u10da\u10d4\u10d1\u10d8\u10e1 \u10db\u10e1\u10dd\u10e4\u10da\u10d8\u10dd \u10e4\u10d4\u10d3\u10d4\u10e0\u10d0\u10ea\u10d8\u10d8\u10e1 (WFME) \u10e1\u10d0\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10dd \u10e1\u10e2\u10d0\u10dc\u10d3\u10d0\u10e0\u10e2\u10d4\u10d1\u10d8\u10e1 \u10d2\u10d0\u10d7\u10d5\u10d0\u10da\u10d8\u10e1\u10ec\u10d8\u10dc\u10d4\u10d1\u10d8\u10d7. \u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d8\u10e1 \u10e1\u10d9\u10dd\u10da\u10d0 \u10d0\u10e0\u10d8\u10e1 \u10e3\u10db\u10d0\u10e6\u10da\u10d4\u10e1\u10d8 \u10d2\u10d0\u10dc\u10d0\u10d7\u10da\u10d4\u10d1\u10d8\u10e1 \u10ee\u10d0\u10e0\u10d8\u10e1\u10ee\u10d8\u10e1 \u10e3\u10d6\u10e0\u10e3\u10dc\u10d5\u10d4\u10da\u10e7\u10dd\u10e4\u10d8\u10e1 \u10d4\u10d5\u10e0\u10dd\u10de\u10e3\u10da\u10d8 \u10d0\u10e1\u10dd\u10ea\u10d8\u10d0\u10ea\u10d8\u10d8\u10e1 (ENQA) \u10d3\u10d0 \u10d4\u10d5\u10e0\u10dd\u10de\u10d8\u10e1 \u10d2\u10d0\u10dc\u10d0\u10d7\u10da\u10d4\u10d1\u10d8\u10e1 (AMEE) \u10ec\u10d4\u10d5\u10e0\u10d8. \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10d8\u10e1 \u10d3\u10d8\u10de\u10da\u10dd\u10db\u10d8 \u10d0\u10e6\u10d8\u10d0\u10e0\u10d4\u10d1\u10e3\u10da\u10d8\u10d0 \u10d4\u10d5\u10e0\u10dd\u10de\u10d8\u10e1 \u10e7\u10d5\u10d4\u10da\u10d0 \u10e5\u10d5\u10d4\u10e7\u10d0\u10dc\u10d0\u10e8\u10d8, \u10d0\u10e8\u10e8-\u10e8\u10d8 ECFMG-\u10d8\u10e1 \u10db\u10d8\u10d4\u10e0, \u10d7\u10e3\u10e0\u10e5\u10d4\u10d7\u10e8\u10d8, \u10d8\u10dc\u10d3\u10dd\u10d4\u10d7\u10e1\u10d0 \u10d3\u10d0 \u10e1\u10ee\u10d5\u10d0 \u10d0\u10e0\u10d0\u10d4\u10e0\u10d7 \u10e5\u10d5\u10d4\u10e7\u10d0\u10dc\u10d0\u10e8\u10d8.</p><p>&nbsp;</p><p>\u10de\u10e0\u10dd\u10d2\u10e0\u10d0\u10db\u10d4\u10d1\u10d8\u10e1 \u10e1\u10ec\u10d0\u10d5\u10da\u10d4\u10d1\u10d8\u10e1 \u10d4\u10dc\u10d0 \u10d0\u10e0\u10d8\u10e1 <strong>\u10d8\u10dc\u10d2\u10da\u10d8\u10e1\u10e3\u10e0\u10d8.</strong><br>&nbsp;</p><p>\u10d3\u10d8\u10de\u10da\u10dd\u10db\u10d8\u10e0\u10d4\u10d1\u10e3\u10da\u10d8 \u10db\u10d4\u10d3\u10d8\u10d9\u10dd\u10e1\u10d8\u10e1 \u10d0\u10d9\u10d0\u10d3\u10d4\u10db\u10d8\u10e3\u10e0\u10d8 \u10ee\u10d0\u10e0\u10d8\u10e1\u10ee\u10d8\u10e1 \u10db\u10e5\u10dd\u10dc\u10d4 \u10de\u10d8\u10e0\u10e1 \u10e8\u10d4\u10e3\u10eb\u10da\u10d8\u10d0 \u10d2\u10d0\u10d0\u10d2\u10e0\u10eb\u10d4\u10da\u10dd\u10e1 \u10e1\u10ec\u10d0\u10d5\u10da\u10d0 \u10d3\u10dd\u10e5\u10e2\u10dd\u10e0\u10d0\u10dc\u10e2\u10e3\u10e0\u10d0\u10e8\u10d8 \u10d0\u10dc \u10d2\u10d0\u10d8\u10d0\u10e0\u10dd\u10e1 \u10e0\u10d4\u10d6\u10d8\u10d3\u10d4\u10dc\u10e2\u10e3\u10e0\u10d8\u10e1 \u10d9\u10e3\u10e0\u10e1\u10d8 (\u10d0\u10dc \u10e3\u10ea\u10ee\u10dd\u10d4\u10d7\u10e8\u10d8 \u10e8\u10d4\u10e1\u10d0\u10d1\u10d0\u10db\u10d8\u10e1\u10d8 \u10e5\u10d5\u10d4\u10e7\u10dc\u10d8\u10e1 \u10d9\u10d0\u10dc\u10dd\u10dc\u10db\u10d3\u10d4\u10d1\u10da\u10dd\u10d1\u10d8\u10d7 \u10d2\u10d0\u10d7\u10d5\u10d0\u10da\u10d8\u10e1\u10ec\u10d8\u10dc\u10d4\u10d1\u10e3\u10da\u10d8 \u10e0\u10d4\u10d6\u10d8\u10d3\u10d4\u10dc\u10e2\u10e3\u10e0\u10d0\u10e1\u10d7\u10d0\u10dc \u10d2\u10d0\u10d7\u10d0\u10dc\u10d0\u10d1\u10e0\u10d4\u10d1\u10e3\u10da\u10d8 \u10d9\u10e3\u10e0\u10e1\u10d8) \u10d3\u10d0 \u10e3\u10dc\u10d8\u10e4\u10d8\u10ea\u10d8\u10e0\u10d4\u10d1\u10e3\u10da\u10d8 \u10e1\u10d0\u10ee\u10d4\u10da\u10db\u10ec\u10d8\u10e4\u10dd \u10d2\u10d0\u10db\u10dd\u10ea\u10d3\u10d8\u10e1 \u10e9\u10d0\u10d1\u10d0\u10e0\u10d4\u10d1\u10d8\u10e1 \u10e8\u10d4\u10db\u10d7\u10ee\u10d5\u10d4\u10d5\u10d0\u10e8\u10d8, \u10db\u10d8\u10d8\u10e6\u10dd\u10e1 \u10d3\u10d0\u10db\u10dd\u10e3\u10d9\u10d8\u10d3\u10d4\u10d1\u10d4\u10da\u10d8 \u10e1\u10d0\u10d4\u10e5\u10d8\u10db\u10dd \u10e1\u10d0\u10e5\u10db\u10d8\u10d0\u10dc\u10dd\u10d1\u10d8\u10e1 \u10e3\u10e4\u10da\u10d4\u10d1\u10d0.<br>&nbsp;</p><p><strong>\u10d3\u10d4\u10e2\u10d0\u10da\u10e3\u10e0\u10d8 \u10d8\u10dc\u10e4\u10dd\u10e0\u10db\u10d0\u10ea\u10d8\u10d0 \u10e1\u10d0\u10d4\u10e0\u10d7\u10d0\u10e8\u10dd\u10e0\u10d8\u10e1\u10dd \u10e1\u10e2\u10e3\u10d3\u10d4\u10dc\u10e2\u10d4\u10d1\u10d8\u10e1 \u10db\u10d8\u10e6\u10d4\u10d1\u10d8\u10e1 \u10ec\u10d4\u10e1\u10d4\u10d1\u10d7\u10d0\u10dc \u10d3\u10d0\u10d9\u10d0\u10d5\u10e8\u10d8\u10e0\u10d4\u10d1\u10d8\u10d7 \u10e8\u10d4\u10d2\u10d8\u10eb\u10da\u10d8\u10d0\u10d7 \u10d8\u10ee\u10d8\u10da\u10dd\u10d7 </strong><a href=\"https://new.alte.ge/ka/saertashoriso-studentebistvis\"><strong>\u10d1\u10db\u10e3\u10da\u10d6\u10d4&nbsp;</strong></a></p>",
+            "locale_additional": {
+              "html_title": "\ud83c\udfe5 \u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d8\u10e1 \u10e1\u10d0\u10d4\u10e0\u10d7\u10d0\u10e8\u10dd\u10e0\u10d8\u10e1\u10dd \u10e1\u10d9\u10dd\u10da\u10d0 | \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10d8"
+            },
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 194,
+            "section_id": 97,
+            "locale": "en",
+            "title": "International Medical",
+            "description": "<p>Study Medicine or Dentistry at Alte University! Earn a globally recognized degree with top medical standards and prepare for a successful healthcare career.</p>",
+            "text": "<p>Medicine is a combined system of scientific knowledge, technology, and practical application, with the aim of diagnosis, treatment, and rehabilitation of disease, as well as working to enhance, and maintain productivity and quality of life. The importance of medicine requires skilled professionals, who are always ready to assume the responsibility of maintaining the well-being of others.</p><p>&nbsp;</p><p>The mission of the International Medical School is to empower and help every single person, who wants to become a competent doctor and health professional, to educate and empower future clinicians to practice patient-centered medicine of the highest standard, prepare competent and compassionate world-class healthcare physicians while fostering a diverse community of aspiring healthcare professionals from around the globe.</p><p>&nbsp;</p><p>International Medical School offers Medical Doctor and Dentistry programs to Georgian and International students.</p><p>&nbsp;</p><p>The international medical program follows the standards set by the World Federation for Medical Education. The International School of Medicine is a member of both the European Association for Quality Assurance in Higher Education (ENQA) and the Association for Medical Education in Europe (AMEE). The diploma of Alte University is recognized in all European countries, in the USA by ECFMG, in Turkey, India, and in many other countries.</p><p>&nbsp;</p><p><strong>The course is taught in English.</strong><br>&nbsp;</p><p>After the course completion, degree holders can continue their study for a Doctorate, or apply for a Residency course, or a residency course equivalent in accordance with laws of their counties, and after completing a standardized unified state examination can begin to pursue their own medical practice.</p><p>&nbsp;</p><p><strong>For more information on international student admission rules, </strong><a href=\"https://new.alte.ge/en/for-international-students\"><strong>click here.</strong></a></p>",
+            "locale_additional": {
+              "html_title": "\ud83c\udfe5 International School of Medicine | Alte University"
+            },
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "section_id": 2,
+      "additional": {
+        "color": "#5f6cb3",
+        "shared_locale": {
+          "gallery": "ka"
+        }
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-07-06T17:28:52.000000Z",
+      "updated_at": "2026-01-22T11:16:22.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Law and Social Sciences",
+      "description": "The components provided by the programs are led by highly qualified academic staff of the university, invited lecturers with appropriate experience and competences",
+      "text": "<p>The aim of Alte University School of Humanities and Social Sciences is to give the student, on the one hand, broad and in-depth theoretical knowledge and, on the other hand, unique, practical skills that will help and assist each of them in achieving professional success.&nbsp;<br><br>The main priority of the School of Humanities and Social Sciences is to train competitive and qualified staff based on the demands of the labor market. The best teachers in the school, modern and innovative teaching methods, and employment-oriented approaches will mold our students into distinguished, innovative, highly qualified professionals who will be competitive in both the Georgian and international employment markets.<br><br>The School of Humanities and Social Sciences operates modern standard curricula, lectures given by highly qualified practicing lecturers and leading specialists in the field, free Chinese Language Courses at the Confucius Institute, Erasmus + exchange programs at leading universities in Europe, and Asia, and internship programs.<br><br>In addition to the above, the School of Humanities and Social Sciences offers a Georgian language training program and the Confucius Institute, which provides students with a unique opportunity to study the Chinese language and continue their studies at universities in the People's Republic of China.</p>",
+      "locale_additional": {
+        "html_title": "",
+        "banner_title": "Law and Social Sciences School"
+      },
+      "active": 1,
+      "translation": {
+        "id": 104,
+        "post_id": 52,
+        "locale": "en",
+        "title": "Law and Social Sciences",
+        "description": "The components provided by the programs are led by highly qualified academic staff of the university, invited lecturers with appropriate experience and competences",
+        "text": "<p>The aim of Alte University School of Humanities and Social Sciences is to give the student, on the one hand, broad and in-depth theoretical knowledge and, on the other hand, unique, practical skills that will help and assist each of them in achieving professional success.&nbsp;<br><br>The main priority of the School of Humanities and Social Sciences is to train competitive and qualified staff based on the demands of the labor market. The best teachers in the school, modern and innovative teaching methods, and employment-oriented approaches will mold our students into distinguished, innovative, highly qualified professionals who will be competitive in both the Georgian and international employment markets.<br><br>The School of Humanities and Social Sciences operates modern standard curricula, lectures given by highly qualified practicing lecturers and leading specialists in the field, free Chinese Language Courses at the Confucius Institute, Erasmus + exchange programs at leading universities in Europe, and Asia, and internship programs.<br><br>In addition to the above, the School of Humanities and Social Sciences offers a Georgian language training program and the Confucius Institute, which provides students with a unique opportunity to study the Chinese language and continue their studies at universities in the People's Republic of China.</p>",
+        "locale_additional": {
+          "html_title": "",
+          "banner_title": "Law and Social Sciences School"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [
+        {
+          "id": 1,
+          "parent_id": null,
+          "type_id": 2,
+          "order_by": null,
+          "deleted_at": null,
+          "created_at": "2023-07-06T09:00:31.000000Z",
+          "updated_at": "2023-07-06T09:00:31.000000Z",
+          "hidden": 0,
+          "locale": "en",
+          "title": "Medicine",
+          "desc": null,
+          "pivot": {
+            "post_id": 52,
+            "directory_id": 1
+          },
+          "translations": [
+            {
+              "id": 1,
+              "title": "\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d0",
+              "desc": null,
+              "directory_id": 1,
+              "locale": "ka"
+            },
+            {
+              "id": 2,
+              "title": "Medicine",
+              "desc": null,
+              "directory_id": 1,
+              "locale": "en"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": 5808,
+          "post_id": 52,
+          "locale": "en",
+          "file": "gallery/Ywgv8biKp1.webp",
+          "name": "Ywgv8biKp1.webp",
+          "video_link": "",
+          "alt": "",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": "2026-03-04T16:38:31.000000Z"
+        },
+        {
+          "id": 6190,
+          "post_id": 52,
+          "locale": "ka",
+          "file": "gallery/DSC007091.webp",
+          "name": "DSC00709 (1).jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [
+        {
+          "id": 121,
+          "locale": "ka",
+          "slug": "ka/samartlisa-da-sotsialur-metsnierebata-skola-2",
+          "slugable_id": 52,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2023-07-06T17:28:52.000000Z",
+          "updated_at": "2023-12-14T10:06:13.000000Z",
+          "base": "samartlisa-da-sotsialur-metsnierebata-skola-2"
+        },
+        {
+          "id": 122,
+          "locale": "en",
+          "slug": "en/law-and-social-sciences",
+          "slugable_id": 52,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2023-07-06T17:28:52.000000Z",
+          "updated_at": "2023-12-14T10:07:04.000000Z",
+          "base": "law-and-social-sciences"
+        }
+      ],
+      "post_directories": [
+        {
+          "id": 123,
+          "post_id": 52,
+          "directory_id": 1,
+          "type": "topics"
+        }
+      ],
+      "component_post_directory": {
+        "id": 76,
+        "component_id": 21,
+        "post_id": 52,
+        "directory_id": null,
+        "created_at": "2023-12-21T08:55:00.000000Z",
+        "updated_at": "2025-01-14T14:15:17.000000Z",
+        "data_type": "connected",
+        "sort": 1,
+        "directory": null
+      },
+      "section": {
+        "id": 2,
+        "type_id": 6,
+        "parent_id": 21,
+        "additional": {
+          "color": "#5f6cb3",
+          "shared_locale": null
+        },
+        "list": 0,
+        "detail": 1,
+        "published": 1,
+        "user_id": 8,
+        "sort": 1,
+        "created_at": "2023-06-27T09:57:10.000000Z",
+        "updated_at": "2026-06-11T10:11:02.000000Z",
+        "deleted_at": null,
+        "type_name": "school",
+        "title": "Law and Social Sciences",
+        "description": "<p>Study Law, International Relations, Psychology, or Journalism at Alte University. Gain theoretical knowledge and hands-on skills for a successful career.</p>",
+        "text": null,
+        "locale_additional": {
+          "html_title": "\u2696\ufe0f School of Law & Social Sciences | Alte University"
+        },
+        "active": 1,
+        "slugs": [
+          {
+            "id": 5,
+            "locale": "ka",
+            "slug": "ka/samartlisa-da-sotsialur-metsnierebata-skola",
+            "slugable_id": 2,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-06-27T09:57:10.000000Z",
+            "updated_at": "2023-12-14T09:52:37.000000Z",
+            "base": "/samartlisa-da-sotsialur-metsnierebata-skola"
+          },
+          {
+            "id": 6,
+            "locale": "en",
+            "slug": "en/law-and-social-sciences-2",
+            "slugable_id": 2,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-06-27T09:57:10.000000Z",
+            "updated_at": "2023-12-14T10:11:55.000000Z",
+            "base": "/law-and-social-sciences-2"
+          }
+        ],
+        "translations": [
+          {
+            "id": 3,
+            "section_id": 2,
+            "locale": "ka",
+            "title": "\u10e1\u10d0\u10db\u10d0\u10e0\u10d7\u10da\u10d8\u10e1\u10d0 \u10d3\u10d0 \u10e1\u10dd\u10ea\u10d8\u10d0\u10da\u10e3\u10e0 \u10db\u10d4\u10ea\u10dc\u10d8\u10d4\u10e0\u10d4\u10d1\u10d0\u10d7\u10d0",
+            "description": "<p>\u10d8\u10e1\u10ec\u10d0\u10d5\u10da\u10d4 \u10e1\u10d0\u10db\u10d0\u10e0\u10d7\u10d0\u10da\u10d8, \u10e1\u10d0\u10d4\u10e0\u10d7\u10d0\u10e8\u10dd\u10e0\u10d8\u10e1\u10dd \u10e3\u10e0\u10d7\u10d8\u10d4\u10e0\u10d7\u10dd\u10d1\u10d4\u10d1\u10d8, \u10e4\u10e1\u10d8\u10e5\u10dd\u10da\u10dd\u10d2\u10d8\u10d0 \u10d3\u10d0 \u10df\u10e3\u10e0\u10dc\u10d0\u10da\u10d8\u10e1\u10e2\u10d8\u10d9\u10d0 \u10d0\u10da\u10e2\u10d4\u10e8\u10d8!</p>",
+            "text": null,
+            "locale_additional": {
+              "html_title": "\u2696\ufe0f \u10e1\u10d0\u10db\u10d0\u10e0\u10d7\u10da\u10d8\u10e1\u10d0 \u10d3\u10d0 \u10e1\u10dd\u10ea\u10d8\u10d0\u10da\u10e3\u10e0 \u10db\u10d4\u10ea\u10dc\u10d8\u10d4\u10e0\u10d4\u10d1\u10d0\u10d7\u10d0 \u10e1\u10d9\u10dd\u10da\u10d0 | \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10d8"
+            },
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 4,
+            "section_id": 2,
+            "locale": "en",
+            "title": "Law and Social Sciences",
+            "description": "<p>Study Law, International Relations, Psychology, or Journalism at Alte University. Gain theoretical knowledge and hands-on skills for a successful career.</p>",
+            "text": null,
+            "locale_additional": {
+              "html_title": "\u2696\ufe0f School of Law & Social Sciences | Alte University"
+            },
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 79,
+      "section_id": 53,
+      "additional": {
+        "color": "#b7c79b",
+        "shared_locale": {
+          "gallery": "ka"
+        }
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-07-19T11:06:27.000000Z",
+      "updated_at": "2026-01-23T10:09:00.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": "2024-11-20 06:35:02",
+      "title": "Information Technology",
+      "description": "The strength of the School of Information Technology is innovative teaching and methodology, which was developed based on the experience of American and European universities",
+      "text": "<p>The goal of the School of Information Technology of Alte University is to give students, on the one hand, broad and in-depth theoretical knowledge and, on the other hand, to develop those unique, practical skills that will support and help each of them to achieve professional success. The main priority of the school is the preparation of competitive and qualified personnel in the international and local employment market based on the requirements of the labor market. The school's highly qualified academic/scientific and visiting staff, modern and innovative teaching methods and employment-oriented approaches will shape our students into outstanding, innovative, highly qualified professionals.</p><p>In addition to academic programs created according to modern and international standards, the strength of the School of Information Technology is innovative teaching and methodology, which was developed based on the experience of American and European universities. Students embark on a journey to learn about technology not just from lectures, but by creating technological products and connecting them to the real world. Through theoretical learning and the development of practical projects, we provide students with a multidisciplinary education and develop a wide range of critical thinking skills. As a result, they will generate innovative ideas and apply their skills to solve real-world problems.</p><p>The School of Information Technology additionally offers:</p><ul><li>The possibility of obtaining the Cisco Academy International Certificate in parallel with the Bachelor of Computer Science academic degree (for more information, please visit the link);&nbsp;</li><li>Studying the \"cyber-security\" training course for students of the computer science program with the educational program of the Secure Academy of the International Academy. Secure Academy is Check Point MIND's cyber-security education program that provides higher education institutions with free cyber education materials, trainings, and virtual labs. If desired, students of Alte University will have the opportunity to pass exams and receive an international certificate;&nbsp;</li><li>Master classes, trainings and public lectures conducted by Georgian and international experts;&nbsp;</li><li>exchange programs for students;&nbsp;</li><li>involvement in research;&nbsp;</li><li>participation in projects of the Digital Transformation Center.</li></ul>",
+      "locale_additional": {
+        "html_title": "",
+        "banner_title": "Information Technology School"
+      },
+      "active": 1,
+      "translation": {
+        "id": 158,
+        "post_id": 79,
+        "locale": "en",
+        "title": "Information Technology",
+        "description": "The strength of the School of Information Technology is innovative teaching and methodology, which was developed based on the experience of American and European universities",
+        "text": "<p>The goal of the School of Information Technology of Alte University is to give students, on the one hand, broad and in-depth theoretical knowledge and, on the other hand, to develop those unique, practical skills that will support and help each of them to achieve professional success. The main priority of the school is the preparation of competitive and qualified personnel in the international and local employment market based on the requirements of the labor market. The school's highly qualified academic/scientific and visiting staff, modern and innovative teaching methods and employment-oriented approaches will shape our students into outstanding, innovative, highly qualified professionals.</p><p>In addition to academic programs created according to modern and international standards, the strength of the School of Information Technology is innovative teaching and methodology, which was developed based on the experience of American and European universities. Students embark on a journey to learn about technology not just from lectures, but by creating technological products and connecting them to the real world. Through theoretical learning and the development of practical projects, we provide students with a multidisciplinary education and develop a wide range of critical thinking skills. As a result, they will generate innovative ideas and apply their skills to solve real-world problems.</p><p>The School of Information Technology additionally offers:</p><ul><li>The possibility of obtaining the Cisco Academy International Certificate in parallel with the Bachelor of Computer Science academic degree (for more information, please visit the link);&nbsp;</li><li>Studying the \"cyber-security\" training course for students of the computer science program with the educational program of the Secure Academy of the International Academy. Secure Academy is Check Point MIND's cyber-security education program that provides higher education institutions with free cyber education materials, trainings, and virtual labs. If desired, students of Alte University will have the opportunity to pass exams and receive an international certificate;&nbsp;</li><li>Master classes, trainings and public lectures conducted by Georgian and international experts;&nbsp;</li><li>exchange programs for students;&nbsp;</li><li>involvement in research;&nbsp;</li><li>participation in projects of the Digital Transformation Center.</li></ul>",
+        "locale_additional": {
+          "html_title": "",
+          "banner_title": "Information Technology School"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [
+        {
+          "id": 4,
+          "parent_id": null,
+          "type_id": 2,
+          "order_by": null,
+          "deleted_at": null,
+          "created_at": "2023-07-06T11:57:24.000000Z",
+          "updated_at": "2023-07-06T11:57:24.000000Z",
+          "hidden": 0,
+          "locale": "en",
+          "title": "Information Technology",
+          "desc": null,
+          "pivot": {
+            "post_id": 79,
+            "directory_id": 4
+          },
+          "translations": [
+            {
+              "id": 7,
+              "title": "\u10e1\u10d0\u10d8\u10dc\u10e4\u10dd\u10e0\u10db\u10d0\u10ea\u10d8\u10dd \u10e2\u10d4\u10e5\u10dc\u10dd\u10da\u10dd\u10d2\u10d8\u10d4\u10d1\u10d8",
+              "desc": null,
+              "directory_id": 4,
+              "locale": "ka"
+            },
+            {
+              "id": 8,
+              "title": "Information Technology",
+              "desc": null,
+              "directory_id": 4,
+              "locale": "en"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": 5820,
+          "post_id": 79,
+          "locale": "ka",
+          "file": "gallery/vG2msgWi2C.webp",
+          "name": "DSC09803.webp",
+          "video_link": "",
+          "alt": "",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 5821,
+          "post_id": 79,
+          "locale": "en",
+          "file": "gallery/9ugMr7tAtY.webp",
+          "name": "DSC09803.webp",
+          "video_link": "",
+          "alt": "",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [
+        {
+          "id": 207,
+          "locale": "ka",
+          "slug": "ka/sainformatsio-teqnologiebis",
+          "slugable_id": 79,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2023-07-19T11:06:27.000000Z",
+          "updated_at": "2024-01-12T12:13:36.000000Z",
+          "base": "sainformatsio-teqnologiebis"
+        },
+        {
+          "id": 208,
+          "locale": "en",
+          "slug": "en/information-technology",
+          "slugable_id": 79,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2023-07-19T11:06:27.000000Z",
+          "updated_at": "2024-01-12T12:17:33.000000Z",
+          "base": "information-technology"
+        }
+      ],
+      "post_directories": [
+        {
+          "id": 147,
+          "post_id": 79,
+          "directory_id": 4,
+          "type": "topics"
+        }
+      ],
+      "component_post_directory": {
+        "id": 77,
+        "component_id": 21,
+        "post_id": 79,
+        "directory_id": null,
+        "created_at": "2023-12-21T08:55:09.000000Z",
+        "updated_at": "2025-01-14T14:15:17.000000Z",
+        "data_type": "connected",
+        "sort": 2,
+        "directory": null
+      },
+      "section": {
+        "id": 53,
+        "type_id": 6,
+        "parent_id": 21,
+        "additional": {
+          "color": "#b7c79b",
+          "shared_locale": null
+        },
+        "list": 0,
+        "detail": 1,
+        "published": 1,
+        "user_id": 8,
+        "sort": 2,
+        "created_at": "2023-07-19T10:55:33.000000Z",
+        "updated_at": "2026-06-11T10:11:02.000000Z",
+        "deleted_at": null,
+        "type_name": "school",
+        "title": "Information Technology (IT)",
+        "description": "<p>Study IT at Alte University! Gain cutting-edge skills, hands-on experience, and international certifications to excel in global and local tech industries.</p>",
+        "text": null,
+        "locale_additional": {
+          "html_title": "\ud83d\udcbb School of Information Technology | Alte University"
+        },
+        "active": 1,
+        "slugs": [
+          {
+            "id": 205,
+            "locale": "ka",
+            "slug": "ka/it-skola",
+            "slugable_id": 53,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-19T10:55:33.000000Z",
+            "updated_at": "2023-12-14T09:55:28.000000Z",
+            "base": "/it-skola"
+          },
+          {
+            "id": 206,
+            "locale": "en",
+            "slug": "en/information-technology-it",
+            "slugable_id": 53,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-19T10:55:33.000000Z",
+            "updated_at": "2023-07-19T10:55:33.000000Z",
+            "base": "/information-technology-it"
+          }
+        ],
+        "translations": [
+          {
+            "id": 105,
+            "section_id": 53,
+            "locale": "ka",
+            "title": "\u10e1\u10d0\u10d8\u10dc\u10e4\u10dd\u10e0\u10db\u10d0\u10ea\u10d8\u10dd \u10e2\u10d4\u10e5\u10dc\u10dd\u10da\u10dd\u10d2\u10d8\u10d4\u10d1\u10d8\u10e1",
+            "description": "<p>\u10e8\u10d4\u10d8\u10e1\u10ec\u10d0\u10d5\u10da\u10d4 \u10e1\u10d0\u10d8\u10dc\u10e4\u10dd\u10e0\u10db\u10d0\u10ea\u10d8\u10dd \u10e2\u10d4\u10e5\u10dc\u10dd\u10da\u10dd\u10d2\u10d8\u10d4\u10d1\u10d8 \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10e8\u10d8 \u10d3\u10d0 \u10db\u10dd\u10d4\u10db\u10d6\u10d0\u10d3\u10d4 \u10ec\u10d0\u10e0\u10db\u10d0\u10e2\u10d4\u10d1\u10e3\u10da\u10d8 \u10d9\u10d0\u10e0\u10d8\u10d4\u10e0\u10d8\u10e1\u10d7\u10d5\u10d8\u10e1!</p>",
+            "text": null,
+            "locale_additional": {
+              "html_title": "\ud83d\udcbb \u10e1\u10d0\u10d8\u10dc\u10e4\u10dd\u10e0\u10db\u10d0\u10ea\u10d8\u10dd \u10e2\u10d4\u10e5\u10dc\u10dd\u10da\u10dd\u10d2\u10d8\u10d4\u10d1\u10d8\u10e1 \u10e1\u10d9\u10dd\u10da\u10d0 | \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10d8"
+            },
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 106,
+            "section_id": 53,
+            "locale": "en",
+            "title": "Information Technology (IT)",
+            "description": "<p>Study IT at Alte University! Gain cutting-edge skills, hands-on experience, and international certifications to excel in global and local tech industries.</p>",
+            "text": null,
+            "locale_additional": {
+              "html_title": "\ud83d\udcbb School of Information Technology | Alte University"
+            },
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 83,
+      "section_id": 57,
+      "additional": {
+        "color": "#c57848",
+        "shared_locale": {
+          "gallery": "ka"
+        }
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-07-24T11:28:44.000000Z",
+      "updated_at": "2026-01-23T10:08:24.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": "2024-11-14 17:36:57",
+      "title": "Business",
+      "description": "The programs operating in the business school are focused on deepening the practical component and using learning methods that develop professional skills",
+      "text": "<p>Undergraduate and graduate programs in business administration and tourism produce specialists with diversified knowledge in the field of management, which significantly increases their employability. The school management and academic staff constantly take care to establish high standards of education based on the implementation of innovative and effective management, permanently update the teaching methodology, develop educational programs and create the best learning environment for students.<br><br><br>The goal of the business school is to prepare bachelors and masters with a development-oriented entrepreneurial mindset and drive who will be globally competitive. Our graduates will have in-depth knowledge and transferable skills in marketing, management, finance and entrepreneurship, in order to be able to create their own successful business, as well as make a significant contribution to the development of existing companies.<br><br><br>Our school offers students to study the specifics of entrepreneurship from the very first semester, a real opportunity to develop and implement a business idea through a start-up garage, the opportunity to receive internal financing and scholarships.<br><br><br>The business school is world-proven by sharing advanced experience and serving to train professional personnel with maximum consideration of national characteristics. The programs operating in the business school are focused on deepening the practical component and using learning methods that develop professional skills.<br><br><br>It should be noted that the students of the school undergo professional practice under the guidance of qualified specialists in various public, private and analytical structures, which are their potential employers. It is also important that our students gain knowledge and experience by sharing similar programs in Western universities and from foreign professors invited from our partner universities.<br><br><br>Students have the opportunity to thoroughly master foreign languages in order to be able to effectively use foreign language literature in the process of learning and practical activities.<br><br><br>Our strengths are teaching based on research and analytics, developing partnership relations with advanced educational institutions, promoting the mobility of students and professors in the international educational space.</p>",
+      "locale_additional": {
+        "html_title": "",
+        "banner_title": "Business School"
+      },
+      "active": 1,
+      "translation": {
+        "id": 166,
+        "post_id": 83,
+        "locale": "en",
+        "title": "Business",
+        "description": "The programs operating in the business school are focused on deepening the practical component and using learning methods that develop professional skills",
+        "text": "<p>Undergraduate and graduate programs in business administration and tourism produce specialists with diversified knowledge in the field of management, which significantly increases their employability. The school management and academic staff constantly take care to establish high standards of education based on the implementation of innovative and effective management, permanently update the teaching methodology, develop educational programs and create the best learning environment for students.<br><br><br>The goal of the business school is to prepare bachelors and masters with a development-oriented entrepreneurial mindset and drive who will be globally competitive. Our graduates will have in-depth knowledge and transferable skills in marketing, management, finance and entrepreneurship, in order to be able to create their own successful business, as well as make a significant contribution to the development of existing companies.<br><br><br>Our school offers students to study the specifics of entrepreneurship from the very first semester, a real opportunity to develop and implement a business idea through a start-up garage, the opportunity to receive internal financing and scholarships.<br><br><br>The business school is world-proven by sharing advanced experience and serving to train professional personnel with maximum consideration of national characteristics. The programs operating in the business school are focused on deepening the practical component and using learning methods that develop professional skills.<br><br><br>It should be noted that the students of the school undergo professional practice under the guidance of qualified specialists in various public, private and analytical structures, which are their potential employers. It is also important that our students gain knowledge and experience by sharing similar programs in Western universities and from foreign professors invited from our partner universities.<br><br><br>Students have the opportunity to thoroughly master foreign languages in order to be able to effectively use foreign language literature in the process of learning and practical activities.<br><br><br>Our strengths are teaching based on research and analytics, developing partnership relations with advanced educational institutions, promoting the mobility of students and professors in the international educational space.</p>",
+        "locale_additional": {
+          "html_title": "",
+          "banner_title": "Business School"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [
+        {
+          "id": 3,
+          "parent_id": null,
+          "type_id": 2,
+          "order_by": null,
+          "deleted_at": null,
+          "created_at": "2023-07-06T11:56:57.000000Z",
+          "updated_at": "2023-07-06T11:56:57.000000Z",
+          "hidden": 0,
+          "locale": "en",
+          "title": "Business",
+          "desc": null,
+          "pivot": {
+            "post_id": 83,
+            "directory_id": 3
+          },
+          "translations": [
+            {
+              "id": 5,
+              "title": "\u10d1\u10d8\u10d6\u10dc\u10d4\u10e1\u10d8",
+              "desc": null,
+              "directory_id": 3,
+              "locale": "ka"
+            },
+            {
+              "id": 6,
+              "title": "Business",
+              "desc": null,
+              "directory_id": 3,
+              "locale": "en"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": 5818,
+          "post_id": 83,
+          "locale": "ka",
+          "file": "gallery/ShOQqZQQW6.webp",
+          "name": "DSC00159.webp",
+          "video_link": "",
+          "alt": "",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 5819,
+          "post_id": 83,
+          "locale": "en",
+          "file": "gallery/NcW4E8gUVQ.webp",
+          "name": "DSC00159.webp",
+          "video_link": "",
+          "alt": "",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [
+        {
+          "id": 221,
+          "locale": "ka",
+          "slug": "ka/biznesis-skola",
+          "slugable_id": 83,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2023-07-24T11:28:44.000000Z",
+          "updated_at": "2023-12-21T08:57:00.000000Z",
+          "base": "biznesis-skola"
+        },
+        {
+          "id": 222,
+          "locale": "en",
+          "slug": "en/business-school",
+          "slugable_id": 83,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2023-07-24T11:28:44.000000Z",
+          "updated_at": "2023-12-21T09:03:44.000000Z",
+          "base": "business-school"
+        }
+      ],
+      "post_directories": [
+        {
+          "id": 156,
+          "post_id": 83,
+          "directory_id": 3,
+          "type": "topics"
+        }
+      ],
+      "component_post_directory": {
+        "id": 75,
+        "component_id": 21,
+        "post_id": 83,
+        "directory_id": null,
+        "created_at": "2023-12-21T08:54:51.000000Z",
+        "updated_at": "2025-01-14T14:15:17.000000Z",
+        "data_type": "connected",
+        "sort": 3,
+        "directory": null
+      },
+      "section": {
+        "id": 57,
+        "type_id": 6,
+        "parent_id": 21,
+        "additional": {
+          "color": "#c57848",
+          "shared_locale": null
+        },
+        "list": 0,
+        "detail": 1,
+        "published": 1,
+        "user_id": 4,
+        "sort": 0,
+        "created_at": "2023-07-24T11:20:49.000000Z",
+        "updated_at": "2026-06-11T10:11:02.000000Z",
+        "deleted_at": null,
+        "type_name": "school",
+        "title": "Business",
+        "description": "<p>Study Business Administration at Alte University! Develop leadership, marketing, finance, and entrepreneurship skills with real-world experience and global insights.</p>",
+        "text": null,
+        "locale_additional": {
+          "html_title": "\ud83d\udcc8 Business School | Alte University"
+        },
+        "active": 1,
+        "slugs": [
+          {
+            "id": 219,
+            "locale": "ka",
+            "slug": "ka/biznesis",
+            "slugable_id": 57,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-24T11:20:49.000000Z",
+            "updated_at": "2023-07-24T11:20:49.000000Z",
+            "base": "/biznesis"
+          },
+          {
+            "id": 220,
+            "locale": "en",
+            "slug": "en/business",
+            "slugable_id": 57,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-24T11:20:49.000000Z",
+            "updated_at": "2023-07-24T11:20:49.000000Z",
+            "base": "/business"
+          }
+        ],
+        "translations": [
+          {
+            "id": 113,
+            "section_id": 57,
+            "locale": "ka",
+            "title": "\u10d1\u10d8\u10d6\u10dc\u10d4\u10e1\u10d8\u10e1",
+            "description": "<p>\u10d8\u10e1\u10ec\u10d0\u10d5\u10da\u10d4 \u10d1\u10d8\u10d6\u10dc\u10d4\u10e1 \u10d0\u10d3\u10db\u10d8\u10dc\u10d8\u10e1\u10e2\u10e0\u10d8\u10e0\u10d4\u10d1\u10d0 \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10e8\u10d8 \u10d3\u10d0 \u10d2\u10d0\u10dc\u10d0\u10d5\u10d8\u10d7\u10d0\u10e0\u10d4 \u10da\u10d8\u10d3\u10d4\u10e0\u10dd\u10d1\u10d8\u10e1\u10d0 \u10d3\u10d0 \u10db\u10d4\u10dc\u10d4\u10ef\u10db\u10d4\u10dc\u10e2\u10d8\u10e1 \u10e3\u10dc\u10d0\u10e0\u10d4\u10d1\u10d8!</p>",
+            "text": null,
+            "locale_additional": {
+              "html_title": "\u10d1\u10d8\u10d6\u10dc\u10d4\u10e1\u10d8\u10e1 \u10e1\u10d9\u10dd\u10da\u10d0 | \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10d8"
+            },
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 114,
+            "section_id": 57,
+            "locale": "en",
+            "title": "Business",
+            "description": "<p>Study Business Administration at Alte University! Develop leadership, marketing, finance, and entrepreneurship skills with real-world experience and global insights.</p>",
+            "text": null,
+            "locale_additional": {
+              "html_title": "\ud83d\udcc8 Business School | Alte University"
+            },
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": 2358,
+      "section_id": 26,
+      "additional": {
+        "start_date": "09/06/2026",
+        "registration": {
+          "link": "https://forms.office.com/pages/responsepage.aspx?id=mXx1gcqE8Ui4kVed91pA_DHXvsW3_wZDmUrVQWuVH3FUQkFEQzY0RUs2U1RCNk9aM1NXN1FBMVg1QS4u&fbclid=IwY2xjawSU1wNleHRuA2FlbQIxMABicmlkETFEVXhkcFh1c2ZjbTZ5VnhPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvugiBKKTr2rFNcjmn8UqqDaStfF2bNZhJozutM__ooBJe97Ar1190njw1uI_aem_amLvhGSUtkpGPUpWDtWKXg&route=shorturl",
+          "email": "https://forms.office.com/pages/responsepage.aspx?id=mXx1gcqE8Ui4kVed91pA_DHXvsW3_wZDmUrVQWuVH3FUQkFEQzY0RUs2U1RCNk9aM1NXN1FBMVg1QS4u&fbclid=IwY2xjawSU1wNleHRuA2FlbQIxMABicmlkETFEVXhkcFh1c2ZjbTZ5VnhPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvugiBKKTr2rFNcjmn8UqqDaStfF2bNZhJozutM__ooBJe97Ar1190njw1uI_aem_amLvhGSUtkpGPUpWDtWKXg&route=shorturl",
+          "enabled": "1",
+          "internal": "0",
+          "start_date": "09/06/2026 00:00"
+        },
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2026-06-09T11:28:11.000000Z",
+      "updated_at": "2026-06-09T11:29:05.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Pre-Registration for Alte University Master\u2019s Programs Is Now Open",
+      "description": "Alte University has opened pre-registration for its Master\u2019s degree programs, designed for ambitious professionals seeking international opportunities, meaningful professional connections, and enhanced career prospects.",
+      "text": "<p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Alte University has opened pre-registration for its<strong> Master\u2019s degree programs</strong>, designed for ambitious professionals seeking international opportunities, meaningful professional connections, and enhanced career prospects.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Students enrolled in the programs will benefit from a dynamic academic environment, industry-oriented learning, and access to a broad professional network that supports both personal and career development.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\"><strong>Program Benefits:</strong></span></p><ul><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Learning from experienced industry practitioners and academic professionals;</span></li><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Access to a strong network of professional and business connections;</span></li><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Individual mentoring sessions with field experts;</span></li><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Career development and employment support through the university\u2019s network of more than 200 partner organizations;</span></li><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Opportunities for international exposure and student exchange programs.</span></li></ul><h3>&nbsp;</h3><h3><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Master of Business Administration (MBA)</span></h3><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">\u25aa\ufe0f Available seats: 30</span><br><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">\u25aa\ufe0f Tuition fee: GEL 2,900</span></p><h3>&nbsp;</h3><h3><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Master of Laws (LL.M.)</span></h3><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">\u25aa\ufe0f Available seats: 30</span><br><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">\u25aa\ufe0f Tuition fee: GEL 2,900</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">To complete your pre-registration, please visit </span><a href=\"https://forms.office.com/pages/responsepage.aspx?id=mXx1gcqE8Ui4kVed91pA_DHXvsW3_wZDmUrVQWuVH3FUQkFEQzY0RUs2U1RCNk9aM1NXN1FBMVg1QS4u&amp;fbclid=IwY2xjawSU1wNleHRuA2FlbQIxMABicmlkETFEVXhkcFh1c2ZjbTZ5VnhPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvugiBKKTr2rFNcjmn8UqqDaStfF2bNZhJozutM__ooBJe97Ar1190njw1uI_aem_amLvhGSUtkpGPUpWDtWKXg&amp;route=shorturl\"><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">link</span></a><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">With the right connections, more is possible.</span></p><p>&nbsp;</p><p>&nbsp;</p>",
+      "locale_additional": {
+        "html_title": "Pre-Registration for Alte University Master\u2019s Programs Is Now Open"
+      },
+      "active": 1,
+      "translation": {
+        "id": 4716,
+        "post_id": 2358,
+        "locale": "en",
+        "title": "Pre-Registration for Alte University Master\u2019s Programs Is Now Open",
+        "description": "Alte University has opened pre-registration for its Master\u2019s degree programs, designed for ambitious professionals seeking international opportunities, meaningful professional connections, and enhanced career prospects.",
+        "text": "<p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Alte University has opened pre-registration for its<strong> Master\u2019s degree programs</strong>, designed for ambitious professionals seeking international opportunities, meaningful professional connections, and enhanced career prospects.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Students enrolled in the programs will benefit from a dynamic academic environment, industry-oriented learning, and access to a broad professional network that supports both personal and career development.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\"><strong>Program Benefits:</strong></span></p><ul><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Learning from experienced industry practitioners and academic professionals;</span></li><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Access to a strong network of professional and business connections;</span></li><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Individual mentoring sessions with field experts;</span></li><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Career development and employment support through the university\u2019s network of more than 200 partner organizations;</span></li><li><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Opportunities for international exposure and student exchange programs.</span></li></ul><h3>&nbsp;</h3><h3><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Master of Business Administration (MBA)</span></h3><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">\u25aa\ufe0f Available seats: 30</span><br><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">\u25aa\ufe0f Tuition fee: GEL 2,900</span></p><h3>&nbsp;</h3><h3><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">Master of Laws (LL.M.)</span></h3><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">\u25aa\ufe0f Available seats: 30</span><br><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">\u25aa\ufe0f Tuition fee: GEL 2,900</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">To complete your pre-registration, please visit </span><a href=\"https://forms.office.com/pages/responsepage.aspx?id=mXx1gcqE8Ui4kVed91pA_DHXvsW3_wZDmUrVQWuVH3FUQkFEQzY0RUs2U1RCNk9aM1NXN1FBMVg1QS4u&amp;fbclid=IwY2xjawSU1wNleHRuA2FlbQIxMABicmlkETFEVXhkcFh1c2ZjbTZ5VnhPc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvugiBKKTr2rFNcjmn8UqqDaStfF2bNZhJozutM__ooBJe97Ar1190njw1uI_aem_amLvhGSUtkpGPUpWDtWKXg&amp;route=shorturl\"><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">link</span></a><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:hsl(0,0%,0%);\">With the right connections, more is possible.</span></p><p>&nbsp;</p><p>&nbsp;</p>",
+        "locale_additional": {
+          "html_title": "Pre-Registration for Alte University Master\u2019s Programs Is Now Open"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [
+        {
+          "id": 7048,
+          "post_id": 2358,
+          "locale": "ka",
+          "file": "cover/-9.webp",
+          "name": "\u10db\u10d0\u10d2\u10d8\u10e1\u10e2\u10e0\u10d0\u10e2\u10e3\u10e0\u10d0\u10e1\u10d8\u10d0\u10ee\u10da\u10d4.png",
+          "video_link": "",
+          "alt": "alte-universitetis-samagistro-programebze-tsinastsari-registratsia-daitsyo",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7049,
+          "post_id": 2358,
+          "locale": "ka",
+          "file": "gallery/-12.webp",
+          "name": "\u10db\u10d0\u10d2\u10d8\u10e1\u10e2\u10e0\u10d0\u10e2\u10e3\u10e0\u10d0\u10e1\u10d8\u10d0\u10ee\u10da\u10d4.png",
+          "video_link": "",
+          "alt": "alte-universitetis-samagistro-programebze-tsinastsari-registratsia-daitsyo",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7050,
+          "post_id": 2358,
+          "locale": "en",
+          "file": "cover/-10.webp",
+          "name": "\u10db\u10d0\u10d2\u10d8\u10e1\u10e2\u10e0\u10d0\u10e2\u10e3\u10e0\u10d0\u10e1\u10d8\u10d0\u10ee\u10da\u10d4.png",
+          "video_link": "",
+          "alt": "pre-registration-for-alte-university-masters-programs-is-now-open-2",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7051,
+          "post_id": 2358,
+          "locale": "en",
+          "file": "gallery/-13.webp",
+          "name": "\u10db\u10d0\u10d2\u10d8\u10e1\u10e2\u10e0\u10d0\u10e2\u10e3\u10e0\u10d0\u10e1\u10d8\u10d0\u10ee\u10da\u10d4.png",
+          "video_link": "",
+          "alt": "pre-registration-for-alte-university-masters-programs-is-now-open-2",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [
+        {
+          "id": 4317,
+          "locale": "ka",
+          "slug": "ka/alte-universitetis-samagistro-programebze-tsinastsari-registratsia-daitsyo",
+          "slugable_id": 2358,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-06-09T11:28:11.000000Z",
+          "updated_at": "2026-06-09T11:28:11.000000Z",
+          "base": "alte-universitetis-samagistro-programebze-tsinastsari-registratsia-daitsyo"
+        },
+        {
+          "id": 4318,
+          "locale": "en",
+          "slug": "en/pre-registration-for-alte-university-masters-programs-is-now-open-3",
+          "slugable_id": 2358,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-06-09T11:28:11.000000Z",
+          "updated_at": "2026-06-09T11:28:11.000000Z",
+          "base": "pre-registration-for-alte-university-masters-programs-is-now-open-3"
+        }
+      ],
+      "post_directories": [],
+      "component_post_directory": null,
+      "section": {
+        "id": 26,
+        "type_id": 3,
+        "parent_id": null,
+        "additional": {
+          "shared_locale": null
+        },
+        "list": 1,
+        "detail": 0,
+        "published": 1,
+        "user_id": 4,
+        "sort": 1,
+        "created_at": "2023-07-06T08:01:13.000000Z",
+        "updated_at": "2026-06-11T10:11:00.000000Z",
+        "deleted_at": null,
+        "type_name": "news",
+        "title": "News",
+        "description": null,
+        "text": null,
+        "locale_additional": null,
+        "active": 1,
+        "slugs": [
+          {
+            "id": 77,
+            "locale": "ka",
+            "slug": "ka/siakhleebi",
+            "slugable_id": 26,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-06T08:01:13.000000Z",
+            "updated_at": "2023-07-06T08:01:13.000000Z",
+            "base": "/siakhleebi"
+          },
+          {
+            "id": 78,
+            "locale": "en",
+            "slug": "en/news",
+            "slugable_id": 26,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-06T08:01:13.000000Z",
+            "updated_at": "2023-07-06T08:01:13.000000Z",
+            "base": "/news"
+          }
+        ],
+        "translations": [
+          {
+            "id": 51,
+            "section_id": 26,
+            "locale": "ka",
+            "title": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d4\u10d4\u10d1\u10d8",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 52,
+            "section_id": 26,
+            "locale": "en",
+            "title": "News",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 2333,
+      "section_id": 26,
+      "additional": {
+        "start_date": "25/05/2026",
+        "registration": {
+          "link": "https://forms.office.com/Pages/ResponsePage.aspx?id=mXx1gcqE8Ui4kVed91pA_Imu6LkC6ilFltreV1lwD9dUODdXS0pNMVZFOTRHRFJNV0RTMUU4UFJCQi4u",
+          "enabled": "1",
+          "internal": "0",
+          "start_date": "25/05/2026 00:00"
+        },
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2026-05-27T11:33:35.000000Z",
+      "updated_at": "2026-05-27T11:33:35.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "WSU Associate professor at Alte University",
+      "description": "On June 3, Alte University will host Dipra Jha, Associate Professor at Washington State University (WSU) and an internationally recognized expert in the hospitality industry.",
+      "text": "<p>On <strong>June 3</strong>, Alte University will host <strong>Dipra Jha</strong>, Associate Professor at Washington State University (WSU) and an internationally recognized expert in the hospitality industry.</p><p>&nbsp;</p><p>As part of the visit, an open seminar will be held on the topic: <strong>\u201cCurrent Trends and Challenges in Tourism and Hospitality\u201d</strong></p><p>&nbsp;</p><p>The seminar will explore the global challenges facing the modern tourism and hospitality industry, changing consumer behaviors and expectations, as well as the latest trends and future directions shaping the sector.</p><p>&nbsp;</p><p>Dipra Jha is an Associate Professor at Washington State University and a recognized industry professional specializing in Hospitality Business Management, Marketing, and International Business.</p><p>&nbsp;</p><p>In 2023, the<strong> International Hospitality Institute</strong> named him among the <strong>100</strong> Most Influential People in USA Hospitality and Travel. He is also a <strong>Fulbright </strong>Specialist actively collaborating with public and private sector organizations worldwide in the fields of tourism, hospitality, and international education.</p><p>&nbsp;</p><p>Attendance at the seminar is free; however, prior registration is required via the <a href=\"https://shorturl.at/z5Ax4?utm_source=chatgpt.com\">following link</a>.</p><p>&nbsp;</p><p>Event will be held June 3, at 12:30 PM.<br>&nbsp;</p>",
+      "locale_additional": {
+        "html_title": "Alte University to Host Washington State University (WSU) Associate Professor and International Hospitality Expert Dipra Jha"
+      },
+      "active": 1,
+      "translation": {
+        "id": 4666,
+        "post_id": 2333,
+        "locale": "en",
+        "title": "WSU Associate professor at Alte University",
+        "description": "On June 3, Alte University will host Dipra Jha, Associate Professor at Washington State University (WSU) and an internationally recognized expert in the hospitality industry.",
+        "text": "<p>On <strong>June 3</strong>, Alte University will host <strong>Dipra Jha</strong>, Associate Professor at Washington State University (WSU) and an internationally recognized expert in the hospitality industry.</p><p>&nbsp;</p><p>As part of the visit, an open seminar will be held on the topic: <strong>\u201cCurrent Trends and Challenges in Tourism and Hospitality\u201d</strong></p><p>&nbsp;</p><p>The seminar will explore the global challenges facing the modern tourism and hospitality industry, changing consumer behaviors and expectations, as well as the latest trends and future directions shaping the sector.</p><p>&nbsp;</p><p>Dipra Jha is an Associate Professor at Washington State University and a recognized industry professional specializing in Hospitality Business Management, Marketing, and International Business.</p><p>&nbsp;</p><p>In 2023, the<strong> International Hospitality Institute</strong> named him among the <strong>100</strong> Most Influential People in USA Hospitality and Travel. He is also a <strong>Fulbright </strong>Specialist actively collaborating with public and private sector organizations worldwide in the fields of tourism, hospitality, and international education.</p><p>&nbsp;</p><p>Attendance at the seminar is free; however, prior registration is required via the <a href=\"https://shorturl.at/z5Ax4?utm_source=chatgpt.com\">following link</a>.</p><p>&nbsp;</p><p>Event will be held June 3, at 12:30 PM.<br>&nbsp;</p>",
+        "locale_additional": {
+          "html_title": "Alte University to Host Washington State University (WSU) Associate Professor and International Hospitality Expert Dipra Jha"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [
+        {
+          "id": 6869,
+          "post_id": 2333,
+          "locale": "ka",
+          "file": "cover/55.webp",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d455.jpg",
+          "video_link": "",
+          "alt": "alte-universiteti-vashingtonis-sakhelmtsifo-universitetis-wsu-asotsirebul-profesorsa-da-luqs-maspindzlobis-saertashoriso-eqsperts-dipra-jas-umaspindzlebs",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6870,
+          "post_id": 2333,
+          "locale": "ka",
+          "file": "gallery/55.webp",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d455.jpg",
+          "video_link": "",
+          "alt": "alte-universiteti-vashingtonis-sakhelmtsifo-universitetis-wsu-asotsirebul-profesorsa-da-luqs-maspindzlobis-saertashoriso-eqsperts-dipra-jas-umaspindzlebs",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6871,
+          "post_id": 2333,
+          "locale": "ka",
+          "file": "og_image/55.jpg",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d455.jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6872,
+          "post_id": 2333,
+          "locale": "en",
+          "file": "cover/55-1.webp",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d455.jpg",
+          "video_link": "",
+          "alt": "Alte University to Host Washington State University (WSU) Associate Professor and International Hospitality Expert Dipra Jha",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6873,
+          "post_id": 2333,
+          "locale": "en",
+          "file": "gallery/55-1.webp",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d455.jpg",
+          "video_link": "",
+          "alt": "Alte University to Host Washington State University (WSU) Associate Professor and International Hospitality Expert Dipra Jha",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6874,
+          "post_id": 2333,
+          "locale": "en",
+          "file": "og_image/55-1.jpg",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d455.jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [
+        {
+          "id": 4271,
+          "locale": "ka",
+          "slug": "ka/wsu-asotsirebuli-profesoris-dipra-jas-viziti-alte-universitetshi",
+          "slugable_id": 2333,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-05-27T11:33:36.000000Z",
+          "updated_at": "2026-05-27T12:06:40.000000Z",
+          "base": "wsu-asotsirebuli-profesoris-dipra-jas-viziti-alte-universitetshi"
+        },
+        {
+          "id": 4272,
+          "locale": "en",
+          "slug": "en/wsu-associate-professor-at-alte-university",
+          "slugable_id": 2333,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-05-27T11:33:36.000000Z",
+          "updated_at": "2026-05-27T12:06:40.000000Z",
+          "base": "wsu-associate-professor-at-alte-university"
+        }
+      ],
+      "post_directories": [],
+      "component_post_directory": null,
+      "section": {
+        "id": 26,
+        "type_id": 3,
+        "parent_id": null,
+        "additional": {
+          "shared_locale": null
+        },
+        "list": 1,
+        "detail": 0,
+        "published": 1,
+        "user_id": 4,
+        "sort": 1,
+        "created_at": "2023-07-06T08:01:13.000000Z",
+        "updated_at": "2026-06-11T10:11:00.000000Z",
+        "deleted_at": null,
+        "type_name": "news",
+        "title": "News",
+        "description": null,
+        "text": null,
+        "locale_additional": null,
+        "active": 1,
+        "slugs": [
+          {
+            "id": 77,
+            "locale": "ka",
+            "slug": "ka/siakhleebi",
+            "slugable_id": 26,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-06T08:01:13.000000Z",
+            "updated_at": "2023-07-06T08:01:13.000000Z",
+            "base": "/siakhleebi"
+          },
+          {
+            "id": 78,
+            "locale": "en",
+            "slug": "en/news",
+            "slugable_id": 26,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-06T08:01:13.000000Z",
+            "updated_at": "2023-07-06T08:01:13.000000Z",
+            "base": "/news"
+          }
+        ],
+        "translations": [
+          {
+            "id": 51,
+            "section_id": 26,
+            "locale": "ka",
+            "title": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d4\u10d4\u10d1\u10d8",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 52,
+            "section_id": 26,
+            "locale": "en",
+            "title": "News",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 2335,
+      "section_id": 26,
+      "additional": {
+        "start_date": "22/05/2026",
+        "registration": {
+          "link": "https://docs.google.com/forms/d/e/1FAIpQLSeDozT1aVaTQdmkxVJDU0Y0CCgnUKizyGSwdpwnWlPDylmHZQ/closedform",
+          "enabled": "1",
+          "internal": "0",
+          "start_date": "22/05/2026 00:00"
+        },
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2026-05-27T12:02:03.000000Z",
+      "updated_at": "2026-05-27T12:02:03.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "\u201eLiving Europe Through Erasmus+\u201c - \u10e1\u10d0\u10d8\u10dc\u10e4\u10dd\u10e0\u10db\u10d0\u10ea\u10d8\u10dd \u10e8\u10d4\u10ee\u10d5\u10d4\u10d3\u10e0\u10d0 \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10e8\u10d8",
+      "description": "If you are interested in international education, student exchange opportunities, or Erasmus Mundus programs, join the interactive event \u201cLiving Europe Through Erasmus+\u201d, organized by the National Erasmus+ Office of Georgia in collaboration with ESN Georgia at Alte University.",
+      "text": "<p>If you are interested in international education, student exchange opportunities, or Erasmus Mundus programs, join the interactive event <strong>\u201cLiving Europe Through Erasmus+\u201d</strong>, organized by the National Erasmus+ Office of Georgia in collaboration with ESN Georgia at Alte University.</p><p>&nbsp;</p><p>The event will bring together students, young people, and Erasmus Mundus scholarship holders who will share their experiences of studying abroad, academic mobility, international student life, and the opportunities offered through the <strong>Erasmus+ </strong>program.</p><p>&nbsp;</p><p>Participants will have the opportunity to receive practical information about international educational programs, mobility processes, and various opportunities available to students.</p><p>&nbsp;</p><p>To attend the event, prior <a href=\"https://forms.gle/dE9Y3qRSJ8uQ7XwG8?utm_source=chatgpt.com\"><strong>registration </strong></a>is required.</p><p>&nbsp;</p><p>May 27, 1:00 PM</p><p>Alte University Campus</p><p>Registration deadline: May 26<br>&nbsp;</p><p><span style=\"color:hsl(0, 75%, 60%);\"><i><strong>*Attendance is free for all interested participants.</strong></i></span></p>",
+      "locale_additional": {
+        "html_title": "\u201eLiving Europe Through Erasmus+\u201c - \u10e1\u10d0\u10d8\u10dc\u10e4\u10dd\u10e0\u10db\u10d0\u10ea\u10d8\u10dd \u10e8\u10d4\u10ee\u10d5\u10d4\u10d3\u10e0\u10d0 \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10e8\u10d8"
+      },
+      "active": 1,
+      "translation": {
+        "id": 4670,
+        "post_id": 2335,
+        "locale": "en",
+        "title": "\u201eLiving Europe Through Erasmus+\u201c - \u10e1\u10d0\u10d8\u10dc\u10e4\u10dd\u10e0\u10db\u10d0\u10ea\u10d8\u10dd \u10e8\u10d4\u10ee\u10d5\u10d4\u10d3\u10e0\u10d0 \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10e8\u10d8",
+        "description": "If you are interested in international education, student exchange opportunities, or Erasmus Mundus programs, join the interactive event \u201cLiving Europe Through Erasmus+\u201d, organized by the National Erasmus+ Office of Georgia in collaboration with ESN Georgia at Alte University.",
+        "text": "<p>If you are interested in international education, student exchange opportunities, or Erasmus Mundus programs, join the interactive event <strong>\u201cLiving Europe Through Erasmus+\u201d</strong>, organized by the National Erasmus+ Office of Georgia in collaboration with ESN Georgia at Alte University.</p><p>&nbsp;</p><p>The event will bring together students, young people, and Erasmus Mundus scholarship holders who will share their experiences of studying abroad, academic mobility, international student life, and the opportunities offered through the <strong>Erasmus+ </strong>program.</p><p>&nbsp;</p><p>Participants will have the opportunity to receive practical information about international educational programs, mobility processes, and various opportunities available to students.</p><p>&nbsp;</p><p>To attend the event, prior <a href=\"https://forms.gle/dE9Y3qRSJ8uQ7XwG8?utm_source=chatgpt.com\"><strong>registration </strong></a>is required.</p><p>&nbsp;</p><p>May 27, 1:00 PM</p><p>Alte University Campus</p><p>Registration deadline: May 26<br>&nbsp;</p><p><span style=\"color:hsl(0, 75%, 60%);\"><i><strong>*Attendance is free for all interested participants.</strong></i></span></p>",
+        "locale_additional": {
+          "html_title": "\u201eLiving Europe Through Erasmus+\u201c - \u10e1\u10d0\u10d8\u10dc\u10e4\u10dd\u10e0\u10db\u10d0\u10ea\u10d8\u10dd \u10e8\u10d4\u10ee\u10d5\u10d4\u10d3\u10e0\u10d0 \u10d0\u10da\u10e2\u10d4 \u10e3\u10dc\u10d8\u10d5\u10d4\u10e0\u10e1\u10d8\u10e2\u10d4\u10e2\u10e8\u10d8"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [
+        {
+          "id": 6880,
+          "post_id": 2335,
+          "locale": "ka",
+          "file": "cover/56.webp",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d456.jpg",
+          "video_link": "",
+          "alt": "living-europe-through-erasmus-sainformatsio-shekhvedra-alte-universitetshi",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6881,
+          "post_id": 2335,
+          "locale": "ka",
+          "file": "gallery/56.webp",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d456.jpg",
+          "video_link": "",
+          "alt": "living-europe-through-erasmus-sainformatsio-shekhvedra-alte-universitetshi",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6882,
+          "post_id": 2335,
+          "locale": "ka",
+          "file": "og_image/56.jpg",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d456.jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6883,
+          "post_id": 2335,
+          "locale": "en",
+          "file": "cover/56-1.webp",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d456.jpg",
+          "video_link": "",
+          "alt": "living-europe-through-erasmus-sainformatsio-shekhvedra-alte-universitetshi",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6884,
+          "post_id": 2335,
+          "locale": "en",
+          "file": "gallery/56-1.webp",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d456.jpg",
+          "video_link": "",
+          "alt": "living-europe-through-erasmus-sainformatsio-shekhvedra-alte-universitetshi",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 6885,
+          "post_id": 2335,
+          "locale": "en",
+          "file": "og_image/56-1.jpg",
+          "name": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d456.jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [
+        {
+          "id": 4275,
+          "locale": "ka",
+          "slug": "ka/living-europe-through-erasmus-sainformatsio-shekhvedra-alte-universitetshi",
+          "slugable_id": 2335,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-05-27T12:02:04.000000Z",
+          "updated_at": "2026-05-27T12:02:04.000000Z",
+          "base": "living-europe-through-erasmus-sainformatsio-shekhvedra-alte-universitetshi"
+        },
+        {
+          "id": 4276,
+          "locale": "en",
+          "slug": "en/living-europe-through-erasmus-sainformatsio-shekhvedra-alte-universitetshi",
+          "slugable_id": 2335,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-05-27T12:02:04.000000Z",
+          "updated_at": "2026-05-27T12:02:04.000000Z",
+          "base": "living-europe-through-erasmus-sainformatsio-shekhvedra-alte-universitetshi"
+        }
+      ],
+      "post_directories": [],
+      "component_post_directory": null,
+      "section": {
+        "id": 26,
+        "type_id": 3,
+        "parent_id": null,
+        "additional": {
+          "shared_locale": null
+        },
+        "list": 1,
+        "detail": 0,
+        "published": 1,
+        "user_id": 4,
+        "sort": 1,
+        "created_at": "2023-07-06T08:01:13.000000Z",
+        "updated_at": "2026-06-11T10:11:00.000000Z",
+        "deleted_at": null,
+        "type_name": "news",
+        "title": "News",
+        "description": null,
+        "text": null,
+        "locale_additional": null,
+        "active": 1,
+        "slugs": [
+          {
+            "id": 77,
+            "locale": "ka",
+            "slug": "ka/siakhleebi",
+            "slugable_id": 26,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-06T08:01:13.000000Z",
+            "updated_at": "2023-07-06T08:01:13.000000Z",
+            "base": "/siakhleebi"
+          },
+          {
+            "id": 78,
+            "locale": "en",
+            "slug": "en/news",
+            "slugable_id": 26,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-07-06T08:01:13.000000Z",
+            "updated_at": "2023-07-06T08:01:13.000000Z",
+            "base": "/news"
+          }
+        ],
+        "translations": [
+          {
+            "id": 51,
+            "section_id": 26,
+            "locale": "ka",
+            "title": "\u10e1\u10d8\u10d0\u10ee\u10da\u10d4\u10d4\u10d1\u10d8",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 52,
+            "section_id": 26,
+            "locale": "en",
+            "title": "News",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": 2352,
+      "section_id": 14,
+      "additional": {
+        "start_date": "05/06/2026 00:00",
+        "registration": {
+          "enabled": "0",
+          "internal": "0"
+        },
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2026-06-05T13:09:33.000000Z",
+      "updated_at": "2026-06-05T13:09:33.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Alte University Hosts Dr. Dipra Jha, Associate Professor at Washington State University",
+      "description": "During his visit, Dr. Jha met with Alte University\u2019s administrative staff, where discussions focused on strengthening Georgia\u2013United States cooperation in the field of tourism and exploring opportunities for future joint projects and academic initiatives.",
+      "text": "<p>Alte University hosted <strong>Dr. Dipra Jha</strong>, Associate Professor at <strong>Washington State University (WSU</strong>) and an internationally recognized expert in tourism and hospitality management.</p><p>&nbsp;</p><p>During his visit, Dr. Jha met with Alte University\u2019s administrative staff, where discussions focused on strengthening Georgia\u2013United States cooperation in the field of tourism and exploring opportunities for future joint projects and academic initiatives.</p><p>&nbsp;</p><p>As part of the visit, Dr. Jha delivered an open seminar titled <i><strong>\u201cCurrent Trends and Challenges in Tourism and Hospitality\u201d</strong></i><strong> </strong>for students, academic staff, and administrative personnel.</p><p>&nbsp;</p><p>During the seminar, he discussed the latest global trends in the tourism and hospitality industry, highlighted contemporary challenges facing the sector, and shared insights into future development prospects and emerging opportunities within the field.</p><p>&nbsp;</p><p>The event provided participants with valuable international perspectives and a deeper understanding of the rapidly evolving tourism and hospitality landscape.</p>",
+      "locale_additional": {
+        "html_title": "Alte University Hosts Dr. Dipra Jha, Associate Professor at Washington State University"
+      },
+      "active": 1,
+      "translation": {
+        "id": 4704,
+        "post_id": 2352,
+        "locale": "en",
+        "title": "Alte University Hosts Dr. Dipra Jha, Associate Professor at Washington State University",
+        "description": "During his visit, Dr. Jha met with Alte University\u2019s administrative staff, where discussions focused on strengthening Georgia\u2013United States cooperation in the field of tourism and exploring opportunities for future joint projects and academic initiatives.",
+        "text": "<p>Alte University hosted <strong>Dr. Dipra Jha</strong>, Associate Professor at <strong>Washington State University (WSU</strong>) and an internationally recognized expert in tourism and hospitality management.</p><p>&nbsp;</p><p>During his visit, Dr. Jha met with Alte University\u2019s administrative staff, where discussions focused on strengthening Georgia\u2013United States cooperation in the field of tourism and exploring opportunities for future joint projects and academic initiatives.</p><p>&nbsp;</p><p>As part of the visit, Dr. Jha delivered an open seminar titled <i><strong>\u201cCurrent Trends and Challenges in Tourism and Hospitality\u201d</strong></i><strong> </strong>for students, academic staff, and administrative personnel.</p><p>&nbsp;</p><p>During the seminar, he discussed the latest global trends in the tourism and hospitality industry, highlighted contemporary challenges facing the sector, and shared insights into future development prospects and emerging opportunities within the field.</p><p>&nbsp;</p><p>The event provided participants with valuable international perspectives and a deeper understanding of the rapidly evolving tourism and hospitality landscape.</p>",
+        "locale_additional": {
+          "html_title": "Alte University Hosts Dr. Dipra Jha, Associate Professor at Washington State University"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [
+        {
+          "id": 7026,
+          "post_id": 2352,
+          "locale": "ka",
+          "file": "og_image/1-1.jpg",
+          "name": "\u10e0\u10e0 (1).jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7027,
+          "post_id": 2352,
+          "locale": "en",
+          "file": "cover/1-2.webp",
+          "name": "\u10e0\u10e0 (1).jpg",
+          "video_link": "",
+          "alt": "alte-university-hosts-dr-dipra-jha-associate-professor-at-washington-state-university",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7028,
+          "post_id": 2352,
+          "locale": "en",
+          "file": "gallery/1-2.webp",
+          "name": "\u10e0\u10e0 (1).jpg",
+          "video_link": "",
+          "alt": "alte-university-hosts-dr-dipra-jha-associate-professor-at-washington-state-university",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7029,
+          "post_id": 2352,
+          "locale": "en",
+          "file": "og_image/1-2.jpg",
+          "name": "\u10e0\u10e0 (1).jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7032,
+          "post_id": 2352,
+          "locale": "ka",
+          "file": "cover/11-1.webp",
+          "name": "\u10e0\u10e0 (1) (1).jpg",
+          "video_link": null,
+          "alt": "dipra-jas-ghia-seminari-alte-universitetshi-tsarmatebit-dasrulda",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": "2026-06-05T13:13:12.000000Z"
+        },
+        {
+          "id": 7033,
+          "post_id": 2352,
+          "locale": "ka",
+          "file": "gallery/11-1.webp",
+          "name": "\u10e0\u10e0 (1) (1).jpg",
+          "video_link": null,
+          "alt": "dipra-jas-ghia-seminari-alte-universitetshi-tsarmatebit-dasrulda",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": "2026-06-05T13:13:12.000000Z"
+        }
+      ],
+      "slugs": [
+        {
+          "id": 4309,
+          "locale": "ka",
+          "slug": "ka/dipra-jas-ghia-seminari-alte-universitetshi-tsarmatebit-dasrulda",
+          "slugable_id": 2352,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-06-05T13:09:34.000000Z",
+          "updated_at": "2026-06-05T13:09:34.000000Z",
+          "base": "dipra-jas-ghia-seminari-alte-universitetshi-tsarmatebit-dasrulda"
+        },
+        {
+          "id": 4310,
+          "locale": "en",
+          "slug": "en/alte-university-hosts-dr-dipra-jha-associate-professor-at-washington-state-university",
+          "slugable_id": 2352,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-06-05T13:09:34.000000Z",
+          "updated_at": "2026-06-05T13:09:34.000000Z",
+          "base": "alte-university-hosts-dr-dipra-jha-associate-professor-at-washington-state-university"
+        }
+      ],
+      "post_directories": [],
+      "component_post_directory": null,
+      "section": {
+        "id": 14,
+        "type_id": 4,
+        "parent_id": null,
+        "additional": {
+          "shared_locale": null
+        },
+        "list": 1,
+        "detail": 0,
+        "published": 1,
+        "user_id": 4,
+        "sort": 2,
+        "created_at": "2023-06-29T13:18:02.000000Z",
+        "updated_at": "2026-06-11T10:11:00.000000Z",
+        "deleted_at": null,
+        "type_name": "event",
+        "title": "Events",
+        "description": null,
+        "text": null,
+        "locale_additional": null,
+        "active": 1,
+        "slugs": [
+          {
+            "id": 43,
+            "locale": "ka",
+            "slug": "ka/ghonisdziebebi",
+            "slugable_id": 14,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-06-29T13:18:02.000000Z",
+            "updated_at": "2023-07-13T07:18:27.000000Z",
+            "base": "/ghonisdziebebi"
+          },
+          {
+            "id": 44,
+            "locale": "en",
+            "slug": "en/events",
+            "slugable_id": 14,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-06-29T13:18:02.000000Z",
+            "updated_at": "2023-07-13T07:18:27.000000Z",
+            "base": "/events"
+          }
+        ],
+        "translations": [
+          {
+            "id": 27,
+            "section_id": 14,
+            "locale": "ka",
+            "title": "\u10e6\u10dd\u10dc\u10d8\u10e1\u10eb\u10d8\u10d4\u10d1\u10d4\u10d1\u10d8",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 28,
+            "section_id": 14,
+            "locale": "en",
+            "title": "Events",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 2360,
+      "section_id": 14,
+      "additional": {
+        "start_date": "09/06/2026 00:00",
+        "registration": {
+          "enabled": "0",
+          "internal": "0"
+        },
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2026-06-10T07:37:55.000000Z",
+      "updated_at": "2026-06-10T07:37:55.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "\"Experience Being a Doctor\" \u2013 Educational Tour for Prospective Students",
+      "description": "The International Medical School at Alte University hosted an educational tour for prospective students interested in pursuing a career in medicine, held at the university campus and Iv. Bokeria University Hospital.",
+      "text": "<p><a href=\"https://alte.edu.ge/en/international-medical\"><strong>The International Medical School</strong></a><strong> </strong>at<span style=\"background-color:transparent;color:#000000;\"> <strong>Alte University </strong>hosted an educational tour for prospective students interested in pursuing a career in medicine, held at the university campus and <strong>Iv. Bokeria University Hospital.</strong></span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#000000;\">As part of the<strong> \u201cExperience Being a Doctor\u201d</strong> project, participants received comprehensive information about the Medical Doctor program, met representatives of the International School of Medicine, learned about the academic environment, and had the opportunity to ask questions about studying medicine at Alte University.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#000000;\">During the tour, students visited the university\u2019s modern simulation centers and laboratories, where medical students develop practical and clinical skills through hands-on training.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#000000;\">The second stage of the program included a visit to Iv. Bokeria University Hospital, where participants, guided by leading healthcare professionals, explored real medical cases and gained valuable insight into clinical practice and patient care.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#000000;\">At the end of the event, each participant was awarded a certificate recognizing their involvement in the project.</span></p>",
+      "locale_additional": {
+        "html_title": "\"Experience Being a Doctor\" \u2013 Educational Tour for Prospective Students"
+      },
+      "active": 1,
+      "translation": {
+        "id": 4720,
+        "post_id": 2360,
+        "locale": "en",
+        "title": "\"Experience Being a Doctor\" \u2013 Educational Tour for Prospective Students",
+        "description": "The International Medical School at Alte University hosted an educational tour for prospective students interested in pursuing a career in medicine, held at the university campus and Iv. Bokeria University Hospital.",
+        "text": "<p><a href=\"https://alte.edu.ge/en/international-medical\"><strong>The International Medical School</strong></a><strong> </strong>at<span style=\"background-color:transparent;color:#000000;\"> <strong>Alte University </strong>hosted an educational tour for prospective students interested in pursuing a career in medicine, held at the university campus and <strong>Iv. Bokeria University Hospital.</strong></span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#000000;\">As part of the<strong> \u201cExperience Being a Doctor\u201d</strong> project, participants received comprehensive information about the Medical Doctor program, met representatives of the International School of Medicine, learned about the academic environment, and had the opportunity to ask questions about studying medicine at Alte University.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#000000;\">During the tour, students visited the university\u2019s modern simulation centers and laboratories, where medical students develop practical and clinical skills through hands-on training.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#000000;\">The second stage of the program included a visit to Iv. Bokeria University Hospital, where participants, guided by leading healthcare professionals, explored real medical cases and gained valuable insight into clinical practice and patient care.</span></p><p>&nbsp;</p><p><span style=\"background-color:transparent;color:#000000;\">At the end of the event, each participant was awarded a certificate recognizing their involvement in the project.</span></p>",
+        "locale_additional": {
+          "html_title": "\"Experience Being a Doctor\" \u2013 Educational Tour for Prospective Students"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [
+        {
+          "id": 1,
+          "parent_id": null,
+          "type_id": 2,
+          "order_by": null,
+          "deleted_at": null,
+          "created_at": "2023-07-06T09:00:31.000000Z",
+          "updated_at": "2023-07-06T09:00:31.000000Z",
+          "hidden": 0,
+          "locale": "en",
+          "title": "Medicine",
+          "desc": null,
+          "pivot": {
+            "post_id": 2360,
+            "directory_id": 1
+          },
+          "translations": [
+            {
+              "id": 1,
+              "title": "\u10db\u10d4\u10d3\u10d8\u10ea\u10d8\u10dc\u10d0",
+              "desc": null,
+              "directory_id": 1,
+              "locale": "ka"
+            },
+            {
+              "id": 2,
+              "title": "Medicine",
+              "desc": null,
+              "directory_id": 1,
+              "locale": "en"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "id": 7054,
+          "post_id": 2360,
+          "locale": "ka",
+          "file": "cover/siax.webp",
+          "name": "siax.jpg",
+          "video_link": "",
+          "alt": "gamotsade-eqimoba-sastsavlo-turi-abiturientebistvis",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7055,
+          "post_id": 2360,
+          "locale": "ka",
+          "file": "gallery/siax.webp",
+          "name": "siax.jpg",
+          "video_link": "",
+          "alt": "gamotsade-eqimoba-sastsavlo-turi-abiturientebistvis",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7056,
+          "post_id": 2360,
+          "locale": "ka",
+          "file": "og_image/siax.jpg",
+          "name": "siax.jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7057,
+          "post_id": 2360,
+          "locale": "en",
+          "file": "cover/siax-1.webp",
+          "name": "siax.jpg",
+          "video_link": "",
+          "alt": "experience-being-a-doctor-educational-tour-for-prospective-students",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7058,
+          "post_id": 2360,
+          "locale": "en",
+          "file": "gallery/siax-1.webp",
+          "name": "siax.jpg",
+          "video_link": "",
+          "alt": "experience-being-a-doctor-educational-tour-for-prospective-students",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7059,
+          "post_id": 2360,
+          "locale": "en",
+          "file": "og_image/siax-1.jpg",
+          "name": "siax.jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [
+        {
+          "id": 4321,
+          "locale": "ka",
+          "slug": "ka/gamotsade-eqimoba-sastsavlo-turi-abiturientebistvis",
+          "slugable_id": 2360,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-06-10T07:37:55.000000Z",
+          "updated_at": "2026-06-10T07:37:55.000000Z",
+          "base": "gamotsade-eqimoba-sastsavlo-turi-abiturientebistvis"
+        },
+        {
+          "id": 4322,
+          "locale": "en",
+          "slug": "en/experience-being-a-doctor-educational-tour-for-prospective-students",
+          "slugable_id": 2360,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-06-10T07:37:55.000000Z",
+          "updated_at": "2026-06-10T07:37:55.000000Z",
+          "base": "experience-being-a-doctor-educational-tour-for-prospective-students"
+        }
+      ],
+      "post_directories": [
+        {
+          "id": 400,
+          "post_id": 2360,
+          "directory_id": 1,
+          "type": "topics"
+        }
+      ],
+      "component_post_directory": null,
+      "section": {
+        "id": 14,
+        "type_id": 4,
+        "parent_id": null,
+        "additional": {
+          "shared_locale": null
+        },
+        "list": 1,
+        "detail": 0,
+        "published": 1,
+        "user_id": 4,
+        "sort": 2,
+        "created_at": "2023-06-29T13:18:02.000000Z",
+        "updated_at": "2026-06-11T10:11:00.000000Z",
+        "deleted_at": null,
+        "type_name": "event",
+        "title": "Events",
+        "description": null,
+        "text": null,
+        "locale_additional": null,
+        "active": 1,
+        "slugs": [
+          {
+            "id": 43,
+            "locale": "ka",
+            "slug": "ka/ghonisdziebebi",
+            "slugable_id": 14,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-06-29T13:18:02.000000Z",
+            "updated_at": "2023-07-13T07:18:27.000000Z",
+            "base": "/ghonisdziebebi"
+          },
+          {
+            "id": 44,
+            "locale": "en",
+            "slug": "en/events",
+            "slugable_id": 14,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-06-29T13:18:02.000000Z",
+            "updated_at": "2023-07-13T07:18:27.000000Z",
+            "base": "/events"
+          }
+        ],
+        "translations": [
+          {
+            "id": 27,
+            "section_id": 14,
+            "locale": "ka",
+            "title": "\u10e6\u10dd\u10dc\u10d8\u10e1\u10eb\u10d8\u10d4\u10d1\u10d4\u10d1\u10d8",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 28,
+            "section_id": 14,
+            "locale": "en",
+            "title": "Events",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    },
+    {
+      "id": 2353,
+      "section_id": 14,
+      "additional": {
+        "start_date": "05/06/2026 00:00",
+        "registration": {
+          "enabled": "0",
+          "internal": "0"
+        },
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2026-06-05T13:26:40.000000Z",
+      "updated_at": "2026-06-05T13:26:40.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Alte University Celebrates International Children\u2019s Day",
+      "description": "To make the day memorable, children were greeted with a variety of sweets, fun activities, and creative entertainment. Together, we created colorful artworks to mark the occasion and celebrate the joy of childhood.",
+      "text": "<p>As part of the celebration of International Children\u2019s Day, Alte University once again welcomed its most special guests.</p><p>&nbsp;</p><p>To make the day memorable, children were greeted with a variety of sweets, fun activities, and creative entertainment. Together, we created colorful artworks to mark the occasion and celebrate the joy of childhood.</p><p>&nbsp;</p><p>The young participants also received symbolic gifts and souvenirs, making the day even more enjoyable and memorable.</p><p>&nbsp;</p><p>Alte University is delighted to continue this cherished tradition and wishes all children a joyful, happy, and inspiring International Children\u2019s Day.</p>",
+      "locale_additional": {
+        "html_title": "Alte University Celebrates International Children\u2019s Day"
+      },
+      "active": 1,
+      "translation": {
+        "id": 4706,
+        "post_id": 2353,
+        "locale": "en",
+        "title": "Alte University Celebrates International Children\u2019s Day",
+        "description": "To make the day memorable, children were greeted with a variety of sweets, fun activities, and creative entertainment. Together, we created colorful artworks to mark the occasion and celebrate the joy of childhood.",
+        "text": "<p>As part of the celebration of International Children\u2019s Day, Alte University once again welcomed its most special guests.</p><p>&nbsp;</p><p>To make the day memorable, children were greeted with a variety of sweets, fun activities, and creative entertainment. Together, we created colorful artworks to mark the occasion and celebrate the joy of childhood.</p><p>&nbsp;</p><p>The young participants also received symbolic gifts and souvenirs, making the day even more enjoyable and memorable.</p><p>&nbsp;</p><p>Alte University is delighted to continue this cherished tradition and wishes all children a joyful, happy, and inspiring International Children\u2019s Day.</p>",
+        "locale_additional": {
+          "html_title": "Alte University Celebrates International Children\u2019s Day"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [
+        {
+          "id": 7034,
+          "post_id": 2353,
+          "locale": "ka",
+          "file": "cover/161.webp",
+          "name": "16 (1).jpg",
+          "video_link": "",
+          "alt": "1-ivnisi-alte-universitetshi",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7035,
+          "post_id": 2353,
+          "locale": "ka",
+          "file": "gallery/161.webp",
+          "name": "16 (1).jpg",
+          "video_link": "",
+          "alt": "1-ivnisi-alte-universitetshi",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7036,
+          "post_id": 2353,
+          "locale": "ka",
+          "file": "og_image/161.jpg",
+          "name": "16 (1).jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7037,
+          "post_id": 2353,
+          "locale": "en",
+          "file": "cover/161-1.webp",
+          "name": "16 (1).jpg",
+          "video_link": "",
+          "alt": "alte-university-celebrates-international-childrens-day",
+          "type": "cover",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7038,
+          "post_id": 2353,
+          "locale": "en",
+          "file": "gallery/161-1.webp",
+          "name": "16 (1).jpg",
+          "video_link": "",
+          "alt": "alte-university-celebrates-international-childrens-day",
+          "type": "gallery",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        },
+        {
+          "id": 7039,
+          "post_id": 2353,
+          "locale": "en",
+          "file": "og_image/161-1.jpg",
+          "name": "16 (1).jpg",
+          "video_link": "",
+          "alt": null,
+          "type": "og_image",
+          "sort": 0,
+          "main": 0,
+          "created_at": null,
+          "updated_at": null
+        }
+      ],
+      "slugs": [
+        {
+          "id": 4311,
+          "locale": "ka",
+          "slug": "ka/1-ivnisi-alte-universitetshi",
+          "slugable_id": 2353,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-06-05T13:26:41.000000Z",
+          "updated_at": "2026-06-05T13:26:41.000000Z",
+          "base": "1-ivnisi-alte-universitetshi"
+        },
+        {
+          "id": 4312,
+          "locale": "en",
+          "slug": "en/alte-university-celebrates-international-childrens-day",
+          "slugable_id": 2353,
+          "slugable_type": "App\\Models\\Post",
+          "created_at": "2026-06-05T13:26:41.000000Z",
+          "updated_at": "2026-06-05T13:26:41.000000Z",
+          "base": "alte-university-celebrates-international-childrens-day"
+        }
+      ],
+      "post_directories": [],
+      "component_post_directory": null,
+      "section": {
+        "id": 14,
+        "type_id": 4,
+        "parent_id": null,
+        "additional": {
+          "shared_locale": null
+        },
+        "list": 1,
+        "detail": 0,
+        "published": 1,
+        "user_id": 4,
+        "sort": 2,
+        "created_at": "2023-06-29T13:18:02.000000Z",
+        "updated_at": "2026-06-11T10:11:00.000000Z",
+        "deleted_at": null,
+        "type_name": "event",
+        "title": "Events",
+        "description": null,
+        "text": null,
+        "locale_additional": null,
+        "active": 1,
+        "slugs": [
+          {
+            "id": 43,
+            "locale": "ka",
+            "slug": "ka/ghonisdziebebi",
+            "slugable_id": 14,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-06-29T13:18:02.000000Z",
+            "updated_at": "2023-07-13T07:18:27.000000Z",
+            "base": "/ghonisdziebebi"
+          },
+          {
+            "id": 44,
+            "locale": "en",
+            "slug": "en/events",
+            "slugable_id": 14,
+            "slugable_type": "App\\Models\\Section",
+            "created_at": "2023-06-29T13:18:02.000000Z",
+            "updated_at": "2023-07-13T07:18:27.000000Z",
+            "base": "/events"
+          }
+        ],
+        "translations": [
+          {
+            "id": 27,
+            "section_id": 14,
+            "locale": "ka",
+            "title": "\u10e6\u10dd\u10dc\u10d8\u10e1\u10eb\u10d8\u10d4\u10d1\u10d4\u10d1\u10d8",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          },
+          {
+            "id": 28,
+            "section_id": 14,
+            "locale": "en",
+            "title": "Events",
+            "description": null,
+            "text": null,
+            "locale_additional": null,
+            "active": 1,
+            "redirect_type": null,
+            "redirect_url": null,
+            "indexable": 1,
+            "created_at": null,
+            "updated_at": null
+          }
+        ]
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": 39,
+      "section_id": null,
+      "additional": {
+        "color": "#ee6658",
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-07-06T12:30:13.000000Z",
+      "updated_at": "2024-03-19T11:21:55.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Innovations and entrepreneurship center",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "redirect_link": "https://alte.edu.ge/en/the-center-for-innovation-and-entrepreneurship"
+      },
+      "active": 1,
+      "translation": {
+        "id": 78,
+        "post_id": 39,
+        "locale": "en",
+        "title": "Innovations and entrepreneurship center",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "redirect_link": "https://alte.edu.ge/en/the-center-for-innovation-and-entrepreneurship"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 21,
+        "component_id": 16,
+        "post_id": 39,
+        "directory_id": null,
+        "created_at": "2023-07-06T12:30:13.000000Z",
+        "updated_at": "2023-12-21T10:47:52.000000Z",
+        "data_type": "manual",
+        "sort": 0,
+        "directory": null
+      },
+      "section": null
+    },
+    {
+      "id": 40,
+      "section_id": null,
+      "additional": {
+        "color": "#ee6658",
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-07-06T12:33:58.000000Z",
+      "updated_at": "2024-02-08T08:25:08.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "International relations",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "redirect_link": "https://alte.edu.ge/en/international-relations-3"
+      },
+      "active": 1,
+      "translation": {
+        "id": 80,
+        "post_id": 40,
+        "locale": "en",
+        "title": "International relations",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "redirect_link": "https://alte.edu.ge/en/international-relations-3"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 22,
+        "component_id": 16,
+        "post_id": 40,
+        "directory_id": null,
+        "created_at": "2023-07-06T12:33:58.000000Z",
+        "updated_at": "2023-12-21T10:47:52.000000Z",
+        "data_type": "manual",
+        "sort": 1,
+        "directory": null
+      },
+      "section": null
+    },
+    {
+      "id": 41,
+      "section_id": null,
+      "additional": {
+        "color": "#ee6658",
+        "shared_locale": ""
+      },
+      "published": 1,
+      "author_id": 4,
+      "sort": null,
+      "created_at": "2023-07-06T12:34:46.000000Z",
+      "updated_at": "2024-03-19T11:23:02.000000Z",
+      "deleted_at": null,
+      "year": null,
+      "sent": null,
+      "title": "Lifelong Learning",
+      "description": null,
+      "text": null,
+      "locale_additional": {
+        "redirect_link": "https://alte.edu.ge/en/lifelong-learning"
+      },
+      "active": 1,
+      "translation": {
+        "id": 82,
+        "post_id": 41,
+        "locale": "en",
+        "title": "Lifelong Learning",
+        "description": null,
+        "text": null,
+        "locale_additional": {
+          "redirect_link": "https://alte.edu.ge/en/lifelong-learning"
+        },
+        "active": 1,
+        "indexable": 1,
+        "redirect_type": null,
+        "redirect_url": null,
+        "created_at": null,
+        "updated_at": null
+      },
+      "directories": [],
+      "files": [],
+      "slugs": [],
+      "post_directories": [],
+      "component_post_directory": {
+        "id": 23,
+        "component_id": 16,
+        "post_id": 41,
+        "directory_id": null,
+        "created_at": "2023-07-06T12:34:46.000000Z",
+        "updated_at": "2023-12-21T10:47:52.000000Z",
+        "data_type": "manual",
+        "sort": 2,
+        "directory": null
+      },
+      "section": null
+    }
+  ],
+  "hero": [
+    {
+      "title": "SDG Sustainability Olympiad",
+      "link": "https://alte.edu.ge/en/sdg-sustainability-olympiad",
+      "image": "gallery__2-80.webp"
+    },
+    {
+      "title": "International Conference 2026",
+      "link": "https://alte.edu.ge/en/international-conference-2026",
+      "image": "gallery_-271-1.webp"
+    },
+    {
+      "title": "Alte University Becomes a Member of the Association of Medical Schools in Europe (AMSE)",
+      "link": "https://alte.edu.ge/en/alte-university-becomes-a-member-of-the-association-of-medical-schools-in-europe-amse",
+      "image": "gallery__2-73.webp"
+    },
+    {
+      "title": "Registration for the Unified National Exams has begun!",
+      "link": "https://alte.edu.ge/ka/ertian-erovnul-gamotsdebze-registratsia-daitsyo",
+      "image": null
+    },
+    {
+      "title": "The Opportunity to Obtain French and Georgian Diplomas",
+      "link": "https://alte.edu.ge/en/the-opportunity-to-obtain-french-diploma-for-alte-university-students",
+      "image": "gallery_kHd8FIPeFA.webp"
+    },
+    {
+      "title": "You Can",
+      "link": "https://alte.edu.ge/en/you-can-a-new-campaign-by-alte-university",
+      "image": "gallery_dfQJMXTEFQ.webp"
+    }
+  ]
+}
